@@ -1,0 +1,181 @@
+attendance-lab 0.1.0: Example chronic absence policy
+All data is synthetic. Modeled on common chronic-absence definitions; not a state-reporting or compliance tool, and the numbers are not any state's official calculation.
+
+Data: 2025-08-18 to 2026-02-27 (122 of 181 calendar school days), 6 schools, 2462 students (2459 rated, 3 with fewer than 10 days), 98 with more than one span.
+Attendance rows: 28297 (28270 counted); 0 input problems; 46 data-quality findings.
+Chronically absent (10% or more of days enrolled): 552 (22.4%). Tiers: 81 severe chronic, 471 moderate chronic, 677 at risk, 1230 satisfactory.
+Absence rate: 6.5% of 281357.5 enrolled student-days (excused 9553, unexcused 8175, suspension 176.5, partial 376.8 days).
+Outreach list: 1269 students (81 intensive, 615 early outreach, 573 universal).
+
+What stands out:
+- 552 of 2459 students enrolled at least 10 days (22.4%) have missed 10% or more of the days they were enrolled, over the first 122 school days through 2026-02-27; 81 of them have missed 20% or more.
+- AP-A (alternative) has the highest chronic absence rate, 44.7%, and ES-B (elementary) the lowest, 13.8%. A school's rate counts students enrolled there at least 10 days, on their days at that school only.
+- By grade, chronic absence runs from 14.8% in grade 5 to 33.9% in grade 12.
+- Absence is highest on Mondays (8.3% of enrolled days) and Fridays (8.7%), against 5.2% from Tuesday to Thursday.
+- Feb 2026 has the highest absence rate of any month so far (7.6%) and Aug 2025 the lowest (5.6%).
+- Early warning: 116 students below 10% today are on pace to cross it by the last day of the calendar, and 252 students missed 10% or more of their last 20 school days, at least 10 points above their rate before (127 of them not chronic yet).
+- 165 students who missed 10% or more of their first 30 school days have been below 10% over the last 20: improvement worth noticing and keeping.
+- For chronically absent students, 52% of days absent were excused and 46% unexcused, so counting only unexcused absences would miss much of the problem.
+- For 13 students, at least 50% of days absent were out-of-school suspensions. That calls for a separate conversation about discipline practice, not attendance outreach alone.
+- Students flagged low income are chronically absent at 28.6%, against 17.5% for other students. The flags are synthetic; in real data a gap like this points to barriers to remove (transportation, health care, housing), not to the students.
+- 1 group cell with fewer than 10 students is suppressed for privacy, as public attendance reports do.
+
+Caveat: Chronic absence is a reason to reach out and support, never a reason to punish. Absences come from illness, transportation, housing, caregiving and how safe and welcome school feels; the outreach list says who to check in with first and why, not what is wrong with anyone.
+
+Outreach list, first 25:
+   1. S889745 HS-A grade 12: intensive, severe chronic
+        absent 47 of 121 days enrolled (38.8%): severe chronic
+        rising: 85% in the last 20 school days vs 29.7% before
+        12 school days absent in a row
+   2. S805288 AP-A grade 10: intensive, severe chronic
+        absent 44.5 of 121 days enrolled (36.8%): severe chronic
+        rising: 60% in the last 20 school days vs 32.2% before
+   3. S369791 ES-A grade 3: intensive, severe chronic
+        absent 34 of 120 days enrolled (28.3%): severe chronic
+        rising: 46.2% in the last 20 school days vs 24.9% before
+        30 of 34 absences on a Monday or Friday
+   4. S054877 ES-C grade K: intensive, severe chronic
+        absent 33 of 120 days enrolled (27.5%): severe chronic
+        rising: 35.9% in the last 20 school days vs 25.9% before
+   5. S826698 AP-A grade 12: intensive, severe chronic
+        absent 33 of 121 days enrolled (27.3%): severe chronic
+        rising: 45% in the last 20 school days vs 23.8% before
+   6. S355271 ES-B grade 1: intensive, severe chronic
+        absent 32.5 of 120 days enrolled (27.1%): severe chronic
+        rising: 41% in the last 20 school days vs 24.4% before
+   7. S749439 HS-A grade 12: intensive, severe chronic
+        absent 32 of 121 days enrolled (26.4%): severe chronic
+        rising: 50% in the last 20 school days vs 21.8% before
+   8. S128273 ES-C grade K: intensive, severe chronic
+        absent 31.5 of 120 days enrolled (26.3%): severe chronic
+        rising: 35.9% in the last 20 school days vs 24.4% before
+   9. S976492 HS-A grade 10: intensive, severe chronic
+        absent 31.5 of 121 days enrolled (26%): severe chronic
+        rising: 40% in the last 20 school days vs 23.3% before
+  10. S582721 ES-C grade K: intensive, severe chronic
+        absent 31 of 120 days enrolled (25.8%): severe chronic
+        rising: 71.8% in the last 20 school days vs 16.9% before
+        8 school days absent in a row
+  11. S774388 MS-A grade 6: intensive, severe chronic
+        absent 30.8 of 121 days enrolled (25.4%): severe chronic
+        rising: 55% in the last 20 school days vs 19.6% before
+  12. S549580 HS-A grade 11: intensive, severe chronic
+        absent 30.5 of 121 days enrolled (25.2%): severe chronic
+        rising: 50% in the last 20 school days vs 20.3% before
+  13. S503197 HS-A grade 11: intensive, severe chronic
+        absent 29 of 121 days enrolled (24%): severe chronic
+        rising: 40% in the last 20 school days vs 20.8% before
+        5 school days absent in a row
+  14. S879683 HS-A grade 12: intensive, severe chronic
+        absent 28.5 of 121 days enrolled (23.6%): severe chronic
+        rising: 35% in the last 20 school days vs 21.3% before
+  15. S047956 ES-C grade 1: intensive, severe chronic
+        absent 28 of 120 days enrolled (23.3%): severe chronic
+        rising: 46.2% in the last 20 school days vs 18.9% before
+  16. S016610 HS-A grade 10: intensive, severe chronic
+        absent 27 of 121 days enrolled (22.3%): severe chronic
+        rising: 40% in the last 20 school days vs 18.8% before
+  17. S558858 HS-A grade 11: intensive, severe chronic
+        absent 27 of 121 days enrolled (22.3%): severe chronic
+        rising: 35% in the last 20 school days vs 19.8% before
+        6 school days absent in a row
+  18. S273300 AP-A grade 10: intensive, severe chronic
+        absent 26 of 121 days enrolled (21.5%): severe chronic
+        rising: 35% in the last 20 school days vs 18.8% before
+  19. S458609 HS-A grade 12: intensive, severe chronic
+        absent 25.5 of 121 days enrolled (21.1%): severe chronic
+        rising: 32.5% in the last 20 school days vs 18.8% before
+  20. S840381 HS-A grade 12: intensive, severe chronic
+        absent 25.5 of 121 days enrolled (21.1%): severe chronic
+        rising: 32.5% in the last 20 school days vs 18.8% before
+  21. S256084 HS-A grade 10: intensive, severe chronic
+        absent 24.5 of 121 days enrolled (20.2%): severe chronic
+        rising: 60% in the last 20 school days vs 12.4% before
+  22. S423413 AP-A grade 11: intensive, severe chronic
+        absent 63 of 121 days enrolled (52.1%): severe chronic
+        7 school days absent in a row
+  23. S311801 HS-A grade 12: intensive, severe chronic
+        absent 52 of 121 days enrolled (43%): severe chronic
+        5 school days absent in a row
+  24. S781994 AP-A grade 9: intensive, severe chronic
+        absent 11 of 26 days enrolled (42.3%): severe chronic
+        8 school days absent in a row
+  25. S549937 ES-B grade K: intensive, severe chronic
+        absent 15 of 36.5 days enrolled (41.1%): severe chronic
+
+Schools (rated students, chronic, rate):
+AP-A alternative: 76, 34, 44.7%
+ES-A elementary: 445, 65, 14.6%
+ES-B elementary: 377, 52, 13.8%
+ES-C elementary: 322, 89, 27.6%
+HS-A high: 778, 234, 30.1%
+MS-A middle: 559, 103, 18.4%
+
+Groups (students, chronic rate):
+District All students: 2459, 22.4%
+Grade band K-5: 1088, 18.3%
+Grade band 6-8: 561, 18.4%
+Grade band 9-12: 810, 30.9%
+Grade K: 182, 22.5%
+Grade 1: 190, 20%
+Grade 2: 176, 17.6%
+Grade 3: 148, 18.2%
+Grade 4: 209, 16.7%
+Grade 5: 183, 14.8%
+Grade 6: 173, 17.9%
+Grade 7: 206, 20.4%
+Grade 8: 182, 16.5%
+Grade 9: 178, 24.7%
+Grade 10: 202, 31.7%
+Grade 11: 238, 32.4%
+Grade 12: 192, 33.9%
+Multilingual learner yes: 295, 22.4%
+Multilingual learner no: 2164, 22.5%
+IEP yes: 349, 23.8%
+IEP no: 2110, 22.2%
+Low income yes: 1091, 28.6%
+Low income no: 1368, 17.5%
+School x grade AP-A grade 9: 14, 28.6%
+School x grade AP-A grade 10: 21, 42.9%
+School x grade AP-A grade 11: 22, 59.1%
+School x grade AP-A grade 12: 19, 42.1%
+School x grade ES-A grade K: 72, 15.3%
+School x grade ES-A grade 1: 86, 12.8%
+School x grade ES-A grade 2: 65, 15.4%
+School x grade ES-A grade 3: 59, 15.3%
+School x grade ES-A grade 4: 84, 13.1%
+School x grade ES-A grade 5: 77, 16.9%
+School x grade ES-A grade 6: 2, suppressed (n < 10)
+School x grade ES-B grade K: 73, 16.4%
+School x grade ES-B grade 1: 59, 18.6%
+School x grade ES-B grade 2: 61, 13.1%
+School x grade ES-B grade 3: 56, 14.3%
+School x grade ES-B grade 4: 62, 12.9%
+School x grade ES-B grade 5: 66, 7.6%
+School x grade ES-C grade K: 48, 37.5%
+School x grade ES-C grade 1: 60, 31.7%
+School x grade ES-C grade 2: 55, 25.5%
+School x grade ES-C grade 3: 38, 28.9%
+School x grade ES-C grade 4: 70, 22.9%
+School x grade ES-C grade 5: 51, 21.6%
+School x grade HS-A grade 9: 168, 23.8%
+School x grade HS-A grade 10: 194, 31.4%
+School x grade HS-A grade 11: 228, 30.3%
+School x grade HS-A grade 12: 188, 34%
+School x grade MS-A grade 6: 171, 18.1%
+School x grade MS-A grade 7: 206, 20.4%
+School x grade MS-A grade 8: 182, 16.5%
+
+Data-quality rules:
+AT001 row       6  Attendance on a non-instructional day (row left out)
+AT002 row       5  Attendance outside enrollment (row left out)
+AT003 row       4  Duplicate student-day (row left out)
+AT004 span      3  Overlapping enrollment spans (later span left out)
+AT005 row       4  Unknown attendance code (row left out)
+AT006 row       3  Partial-day minutes longer than the day (row left out)
+AT007 span      3  Enrollment with zero instructional days (span left out)
+AT008 row       5  Attendance dated after the as-of date (row left out)
+AT009 span      2  Grade outside the school's grades (kept, check the grade)
+AT010 span      2  Exit before entry (span left out)
+AT011 row       6  Minutes do not fit the code (kept, minutes ignored (a partial day with none counts as present))
+AT012 student   3  Group flags change between spans (kept, latest span's flags used)

@@ -1,0 +1,60 @@
+dimension,group,students,chronic,chronic_pct,status
+School,AP-A,76,34,44.7,shown
+School,ES-A,445,65,14.6,shown
+School,ES-B,377,52,13.8,shown
+School,ES-C,322,89,27.6,shown
+School,HS-A,778,234,30.1,shown
+School,MS-A,559,103,18.4,shown
+District,All students,2459,552,22.4,shown
+Grade band,K-5,1088,199,18.3,shown
+Grade band,6-8,561,103,18.4,shown
+Grade band,9-12,810,250,30.9,shown
+Grade,K,182,41,22.5,shown
+Grade,1,190,38,20,shown
+Grade,2,176,31,17.6,shown
+Grade,3,148,27,18.2,shown
+Grade,4,209,35,16.7,shown
+Grade,5,183,27,14.8,shown
+Grade,6,173,31,17.9,shown
+Grade,7,206,42,20.4,shown
+Grade,8,182,30,16.5,shown
+Grade,9,178,44,24.7,shown
+Grade,10,202,64,31.7,shown
+Grade,11,238,77,32.4,shown
+Grade,12,192,65,33.9,shown
+Multilingual learner,yes,295,66,22.4,shown
+Multilingual learner,no,2164,486,22.5,shown
+IEP,yes,349,83,23.8,shown
+IEP,no,2110,469,22.2,shown
+Low income,yes,1091,312,28.6,shown
+Low income,no,1368,240,17.5,shown
+School x grade,AP-A grade 9,14,4,28.6,shown
+School x grade,AP-A grade 10,21,9,42.9,shown
+School x grade,AP-A grade 11,22,13,59.1,shown
+School x grade,AP-A grade 12,19,8,42.1,shown
+School x grade,ES-A grade K,72,11,15.3,shown
+School x grade,ES-A grade 1,86,11,12.8,shown
+School x grade,ES-A grade 2,65,10,15.4,shown
+School x grade,ES-A grade 3,59,9,15.3,shown
+School x grade,ES-A grade 4,84,11,13.1,shown
+School x grade,ES-A grade 5,77,13,16.9,shown
+School x grade,ES-A grade 6,2,,,suppressed
+School x grade,ES-B grade K,73,12,16.4,shown
+School x grade,ES-B grade 1,59,11,18.6,shown
+School x grade,ES-B grade 2,61,8,13.1,shown
+School x grade,ES-B grade 3,56,8,14.3,shown
+School x grade,ES-B grade 4,62,8,12.9,shown
+School x grade,ES-B grade 5,66,5,7.6,shown
+School x grade,ES-C grade K,48,18,37.5,shown
+School x grade,ES-C grade 1,60,19,31.7,shown
+School x grade,ES-C grade 2,55,14,25.5,shown
+School x grade,ES-C grade 3,38,11,28.9,shown
+School x grade,ES-C grade 4,70,16,22.9,shown
+School x grade,ES-C grade 5,51,11,21.6,shown
+School x grade,HS-A grade 9,168,40,23.8,shown
+School x grade,HS-A grade 10,194,61,31.4,shown
+School x grade,HS-A grade 11,228,69,30.3,shown
+School x grade,HS-A grade 12,188,64,34,shown
+School x grade,MS-A grade 6,171,31,18.1,shown
+School x grade,MS-A grade 7,206,42,20.4,shown
+School x grade,MS-A grade 8,182,30,16.5,shown

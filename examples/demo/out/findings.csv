@@ -1,0 +1,47 @@
+rule,scope,student_id,school,ref,date,detail
+AT001,row,S265020,HS-A,attendance.csv:18822,2025-12-29,"AU on 2025-12-29 (Mon), not an instructional day at HS-A"
+AT001,row,S385242,MS-A,attendance.csv:8583,2025-10-14,"AU on 2025-10-14 (Tue), not an instructional day at MS-A"
+AT001,row,S449776,HS-A,attendance.csv:18823,2025-12-30,"AU on 2025-12-30 (Tue), not an instructional day at HS-A"
+AT001,row,S839523,ES-B,attendance.csv:8582,2025-10-13,"AU on 2025-10-13 (Mon), not an instructional day at ES-B"
+AT001,row,S900852,HS-A,attendance.csv:18821,2025-12-25,"AU on 2025-12-25 (Thu), not an instructional day at HS-A"
+AT001,row,S904765,MS-A,attendance.csv:2058,2025-09-01,"AU on 2025-09-01 (Mon), not an instructional day at MS-A"
+AT002,row,S150865,ES-A,attendance.csv:3872,2025-09-12,"AE on 2025-09-12, but S150865 is not enrolled at ES-A that day"
+AT002,row,S454699,ES-A,attendance.csv:4220,2025-09-15,"AE on 2025-09-15, but S454699 is not enrolled at ES-A that day"
+AT002,row,S701390,ES-A,attendance.csv:16550,2025-12-08,"AE on 2025-12-08, but S701390 is not enrolled at ES-A that day"
+AT002,row,S765099,ES-C,attendance.csv:9832,2025-10-22,"AE on 2025-10-22, but S765099 is not enrolled at ES-C that day"
+AT002,row,S769160,ES-B,attendance.csv:8722,2025-10-15,"AE on 2025-10-15, but S769160 is not enrolled at ES-B that day"
+AT003,row,S306415,HS-A,attendance.csv:11655,2025-11-04,second row for S306415 on 2025-11-04 (AU)
+AT003,row,S487470,ES-B,attendance.csv:28138,2026-02-27,second row for S487470 on 2026-02-27 (AU)
+AT003,row,S558858,HS-A,attendance.csv:14586,2025-11-21,second row for S558858 on 2025-11-21 (AU)
+AT003,row,S601035,MS-A,attendance.csv:22277,2026-01-26,second row for S601035 on 2026-01-26 (AU)
+AT004,span,S372516,ES-B,enrollment.csv:965,2025-09-17,ES-B from 2025-09-17 overlaps ES-C from 2025-08-18 to open
+AT004,span,S799498,ES-C,enrollment.csv:2030,2025-11-25,ES-C from 2025-11-25 overlaps ES-B from 2025-08-18 to open
+AT004,span,S908410,ES-C,enrollment.csv:2297,2025-10-21,ES-C from 2025-10-21 overlaps ES-B from 2025-08-18 to open
+AT005,row,S121637,MS-A,attendance.csv:27749,2026-02-26,"code 'ABS' on 2026-02-26 is not one of P, AE, AU, T, ED, ISS, OSS"
+AT005,row,S150194,ES-C,attendance.csv:16118,2025-12-05,"code 'X' on 2025-12-05 is not one of P, AE, AU, T, ED, ISS, OSS"
+AT005,row,S611439,ES-A,attendance.csv:5375,2025-09-22,"code 'EX' on 2025-09-22 is not one of P, AE, AU, T, ED, ISS, OSS"
+AT005,row,S966831,HS-A,attendance.csv:15440,2025-12-01,"code 'U' on 2025-12-01 is not one of P, AE, AU, T, ED, ISS, OSS"
+AT006,row,S239129,MS-A,attendance.csv:5944,2025-09-25,T with 543 minutes missed on a 400-minute day
+AT006,row,S279602,ES-C,attendance.csv:10950,2025-10-30,T with 536 minutes missed on a 390-minute day
+AT006,row,S896225,MS-A,attendance.csv:7971,2025-10-07,T with 543 minutes missed on a 400-minute day
+AT007,span,S163029,ES-C,enrollment.csv:432,2025-12-22,2025-12-22 to 2026-01-01 has no instructional day at ES-C
+AT007,span,S606045,ES-A,enrollment.csv:1554,2025-12-22,2025-12-22 to 2026-01-01 has no instructional day at ES-A
+AT007,span,S742502,HS-A,enrollment.csv:1895,2025-12-22,2025-12-22 to 2026-01-01 has no instructional day at HS-A
+AT008,row,S259146,MS-A,attendance.csv:28296,2026-03-11,"AE on 2026-03-11, after the as-of date 2026-02-27"
+AT008,row,S461425,HS-A,attendance.csv:28295,2026-03-06,"AE on 2026-03-06, after the as-of date 2026-02-27"
+AT008,row,S814168,ES-A,attendance.csv:28294,2026-03-05,"AE on 2026-03-05, after the as-of date 2026-02-27"
+AT008,row,S848743,HS-A,attendance.csv:28298,2026-03-18,"AE on 2026-03-18, after the as-of date 2026-02-27"
+AT008,row,S907164,HS-A,attendance.csv:28297,2026-03-11,"AE on 2026-03-11, after the as-of date 2026-02-27"
+AT009,span,S224690,ES-A,enrollment.csv:582,2025-08-18,"grade 6 at ES-A, which serves K to 5"
+AT009,span,S240985,ES-A,enrollment.csv:620,2025-08-18,"grade 6 at ES-A, which serves K to 5"
+AT010,span,S689993,ES-C,enrollment.csv:1769,2025-10-06,exit 2025-10-03 is before entry 2025-10-06
+AT010,span,S895018,ES-C,enrollment.csv:2257,2025-10-06,exit 2025-10-03 is before entry 2025-10-06
+AT011,row,S093817,HS-A,attendance.csv:7806,2025-10-07,AU on 2025-10-07 with 75 minutes_missed; minutes ignored
+AT011,row,S097166,MS-A,attendance.csv:6837,2025-10-01,AU on 2025-10-01 with 72 minutes_missed; minutes ignored
+AT011,row,S533429,ES-B,attendance.csv:10993,2025-10-30,T on 2025-10-30 with no minutes_missed; counted present
+AT011,row,S713556,ES-B,attendance.csv:18464,2025-12-18,T on 2025-12-18 with no minutes_missed; counted present
+AT011,row,S813416,HS-A,attendance.csv:8137,2025-10-08,AE on 2025-10-08 with 56 minutes_missed; minutes ignored
+AT011,row,S988908,ES-A,attendance.csv:17266,2025-12-11,T on 2025-12-11 with no minutes_missed; counted present
+AT012,student,S175438,AP-A,S175438,,IEP differs across 2 spans; latest used
+AT012,student,S473674,ES-B,S473674,,IEP differs across 2 spans; latest used
+AT012,student,S712407,AP-A,S712407,,IEP differs across 2 spans; latest used

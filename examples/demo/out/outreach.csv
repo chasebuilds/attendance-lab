@@ -1,0 +1,1270 @@
+rank,student_id,school,grade,support,tier,absence_pct,absent_days,enrolled_days,trend,conversation,reasons
+1,S889745,HS-A,12,intensive,severe chronic,38.8,47,121,rising,,absent 47 of 121 days enrolled (38.8%): severe chronic; rising: 85% in the last 20 school days vs 29.7% before; 12 school days absent in a row
+2,S805288,AP-A,10,intensive,severe chronic,36.8,44.5,121,rising,,absent 44.5 of 121 days enrolled (36.8%): severe chronic; rising: 60% in the last 20 school days vs 32.2% before
+3,S369791,ES-A,3,intensive,severe chronic,28.3,34,120,rising,,absent 34 of 120 days enrolled (28.3%): severe chronic; rising: 46.2% in the last 20 school days vs 24.9% before; 30 of 34 absences on a Monday or Friday
+4,S054877,ES-C,K,intensive,severe chronic,27.5,33,120,rising,,absent 33 of 120 days enrolled (27.5%): severe chronic; rising: 35.9% in the last 20 school days vs 25.9% before
+5,S826698,AP-A,12,intensive,severe chronic,27.3,33,121,rising,,absent 33 of 121 days enrolled (27.3%): severe chronic; rising: 45% in the last 20 school days vs 23.8% before
+6,S355271,ES-B,1,intensive,severe chronic,27.1,32.5,120,rising,,absent 32.5 of 120 days enrolled (27.1%): severe chronic; rising: 41% in the last 20 school days vs 24.4% before
+7,S749439,HS-A,12,intensive,severe chronic,26.4,32,121,rising,,absent 32 of 121 days enrolled (26.4%): severe chronic; rising: 50% in the last 20 school days vs 21.8% before
+8,S128273,ES-C,K,intensive,severe chronic,26.3,31.5,120,rising,,absent 31.5 of 120 days enrolled (26.3%): severe chronic; rising: 35.9% in the last 20 school days vs 24.4% before
+9,S976492,HS-A,10,intensive,severe chronic,26,31.5,121,rising,,absent 31.5 of 121 days enrolled (26%): severe chronic; rising: 40% in the last 20 school days vs 23.3% before
+10,S582721,ES-C,K,intensive,severe chronic,25.8,31,120,rising,,absent 31 of 120 days enrolled (25.8%): severe chronic; rising: 71.8% in the last 20 school days vs 16.9% before; 8 school days absent in a row
+11,S774388,MS-A,6,intensive,severe chronic,25.4,30.8,121,rising,,absent 30.8 of 121 days enrolled (25.4%): severe chronic; rising: 55% in the last 20 school days vs 19.6% before
+12,S549580,HS-A,11,intensive,severe chronic,25.2,30.5,121,rising,,absent 30.5 of 121 days enrolled (25.2%): severe chronic; rising: 50% in the last 20 school days vs 20.3% before
+13,S503197,HS-A,11,intensive,severe chronic,24,29,121,rising,,absent 29 of 121 days enrolled (24%): severe chronic; rising: 40% in the last 20 school days vs 20.8% before; 5 school days absent in a row
+14,S879683,HS-A,12,intensive,severe chronic,23.6,28.5,121,rising,,absent 28.5 of 121 days enrolled (23.6%): severe chronic; rising: 35% in the last 20 school days vs 21.3% before
+15,S047956,ES-C,1,intensive,severe chronic,23.3,28,120,rising,,absent 28 of 120 days enrolled (23.3%): severe chronic; rising: 46.2% in the last 20 school days vs 18.9% before
+16,S016610,HS-A,10,intensive,severe chronic,22.3,27,121,rising,,absent 27 of 121 days enrolled (22.3%): severe chronic; rising: 40% in the last 20 school days vs 18.8% before
+17,S558858,HS-A,11,intensive,severe chronic,22.3,27,121,rising,,absent 27 of 121 days enrolled (22.3%): severe chronic; rising: 35% in the last 20 school days vs 19.8% before; 6 school days absent in a row
+18,S273300,AP-A,10,intensive,severe chronic,21.5,26,121,rising,,absent 26 of 121 days enrolled (21.5%): severe chronic; rising: 35% in the last 20 school days vs 18.8% before
+19,S458609,HS-A,12,intensive,severe chronic,21.1,25.5,121,rising,,absent 25.5 of 121 days enrolled (21.1%): severe chronic; rising: 32.5% in the last 20 school days vs 18.8% before
+20,S840381,HS-A,12,intensive,severe chronic,21.1,25.5,121,rising,,absent 25.5 of 121 days enrolled (21.1%): severe chronic; rising: 32.5% in the last 20 school days vs 18.8% before
+21,S256084,HS-A,10,intensive,severe chronic,20.2,24.5,121,rising,,absent 24.5 of 121 days enrolled (20.2%): severe chronic; rising: 60% in the last 20 school days vs 12.4% before
+22,S423413,AP-A,11,intensive,severe chronic,52.1,63,121,,,absent 63 of 121 days enrolled (52.1%): severe chronic; 7 school days absent in a row
+23,S311801,HS-A,12,intensive,severe chronic,43,52,121,,,absent 52 of 121 days enrolled (43%): severe chronic; 5 school days absent in a row
+24,S781994,AP-A,9,intensive,severe chronic,42.3,11,26,,,absent 11 of 26 days enrolled (42.3%): severe chronic; 8 school days absent in a row
+25,S549937,ES-B,K,intensive,severe chronic,41.1,15,36.5,,,absent 15 of 36.5 days enrolled (41.1%): severe chronic
+26,S571866,ES-C,3,intensive,severe chronic,40,4,10,,,absent 4 of 10 days enrolled (40%): severe chronic
+27,S059178,HS-A,10,intensive,severe chronic,37,10,27,,,absent 10 of 27 days enrolled (37%): severe chronic
+28,S374338,MS-A,8,intensive,severe chronic,37,10,27,,,absent 10 of 27 days enrolled (37%): severe chronic
+29,S926014,ES-C,1,intensive,severe chronic,31.9,15,47,,,absent 15 of 47 days enrolled (31.9%): severe chronic
+30,S167904,ES-C,2,intensive,severe chronic,31.7,38,120,,,absent 38 of 120 days enrolled (31.7%): severe chronic
+31,S175482,MS-A,6,intensive,severe chronic,30.8,4,13,,,absent 4 of 13 days enrolled (30.8%): severe chronic
+32,S481350,HS-A,11,intensive,severe chronic,30.8,4,13,,,absent 4 of 13 days enrolled (30.8%): severe chronic
+33,S256631,ES-A,4,intensive,severe chronic,29.8,7,23.5,,,absent 7 of 23.5 days enrolled (29.8%): severe chronic; 7 school days absent in a row
+34,S460288,HS-A,9,intensive,severe chronic,29.2,7,24,,,absent 7 of 24 days enrolled (29.2%): severe chronic; 7 school days absent in a row
+35,S195747,ES-A,4,intensive,severe chronic,28.3,7.5,26.5,,,absent 7.5 of 26.5 days enrolled (28.3%): severe chronic; 7 school days absent in a row
+36,S406030,HS-A,12,intensive,severe chronic,27.3,33,121,,,absent 33 of 121 days enrolled (27.3%): severe chronic; 6 school days absent in a row
+37,S036238,ES-B,K,intensive,severe chronic,26.7,32,120,,,absent 32 of 120 days enrolled (26.7%): severe chronic
+38,S364457,HS-A,10,intensive,severe chronic,26.4,32,121,,,absent 32 of 121 days enrolled (26.4%): severe chronic; 6 school days absent in a row
+39,S887915,ES-C,1,intensive,severe chronic,25.8,31,120,,,absent 31 of 120 days enrolled (25.8%): severe chronic
+40,S704628,HS-A,11,intensive,severe chronic,25.6,31,121,,,absent 31 of 121 days enrolled (25.6%): severe chronic
+41,S822189,AP-A,10,intensive,severe chronic,25.6,31,121,,,absent 31 of 121 days enrolled (25.6%): severe chronic; 8 school days absent in a row
+42,S717600,HS-A,12,intensive,severe chronic,25.5,19,74.5,,,absent 19 of 74.5 days enrolled (25.5%): severe chronic
+43,S655886,HS-A,10,intensive,severe chronic,25.2,30.5,121,,,absent 30.5 of 121 days enrolled (25.2%): severe chronic
+44,S717420,MS-A,7,intensive,severe chronic,25,3,12,,,absent 3 of 12 days enrolled (25%): severe chronic
+45,S112967,HS-A,12,intensive,severe chronic,24.8,30,121,,,absent 30 of 121 days enrolled (24.8%): severe chronic
+46,S440337,HS-A,9,intensive,severe chronic,24.8,30,121,,,absent 30 of 121 days enrolled (24.8%): severe chronic; 6 school days absent in a row
+47,S459518,HS-A,11,intensive,severe chronic,24.8,30,121,recovering,,"absent 30 of 121 days enrolled (24.8%): severe chronic; improving: 56.7% in the first 30 school days, 5% in the last 20; 6 school days absent in a row"
+48,S554163,HS-A,10,intensive,severe chronic,24.8,30,121,,,absent 30 of 121 days enrolled (24.8%): severe chronic; 5 school days absent in a row
+49,S560494,HS-A,10,intensive,severe chronic,24.8,30,121,,,absent 30 of 121 days enrolled (24.8%): severe chronic
+50,S725205,HS-A,11,intensive,severe chronic,24.8,30,121,,,absent 30 of 121 days enrolled (24.8%): severe chronic
+51,S422785,MS-A,7,intensive,severe chronic,24.4,29.5,121,,,absent 29.5 of 121 days enrolled (24.4%): severe chronic
+52,S655316,MS-A,7,intensive,severe chronic,24.4,29.5,121,,,absent 29.5 of 121 days enrolled (24.4%): severe chronic; 8 school days absent in a row
+53,S455068,ES-C,4,intensive,severe chronic,24.2,29,120,,,absent 29 of 120 days enrolled (24.2%): severe chronic
+54,S609958,HS-A,11,intensive,severe chronic,24,29,121,,,absent 29 of 121 days enrolled (24%): severe chronic; 8 school days absent in a row
+55,S990154,ES-B,3,intensive,severe chronic,23.8,28.5,120,,,absent 28.5 of 120 days enrolled (23.8%): severe chronic
+56,S120964,MS-A,8,intensive,severe chronic,22.8,20.5,90,,,absent 20.5 of 90 days enrolled (22.8%): severe chronic
+57,S338465,HS-A,11,intensive,severe chronic,22.7,27.5,121,,,absent 27.5 of 121 days enrolled (22.7%): severe chronic; 20 of 28 absences on a Monday or Friday
+58,S719033,ES-A,4,intensive,severe chronic,22.4,5.5,24.5,,,absent 5.5 of 24.5 days enrolled (22.4%): severe chronic
+59,S025783,HS-A,12,intensive,severe chronic,22.3,27,121,,,absent 27 of 121 days enrolled (22.3%): severe chronic
+60,S452820,MS-A,8,intensive,severe chronic,22.3,27,121,,,absent 27 of 121 days enrolled (22.3%): severe chronic
+61,S132637,HS-A,12,intensive,severe chronic,21.9,26.5,121,,,absent 26.5 of 121 days enrolled (21.9%): severe chronic
+62,S506418,HS-A,10,intensive,severe chronic,21.9,26.5,121,recovering,,"absent 26.5 of 121 days enrolled (21.9%): severe chronic; improving: 50% in the first 30 school days, 5% in the last 20"
+63,S811528,ES-C,2,intensive,severe chronic,21.9,26.3,120,,,absent 26.3 of 120 days enrolled (21.9%): severe chronic; 20 of 28 absences on a Monday or Friday
+64,S912434,HS-A,9,intensive,severe chronic,21.8,19,87,recovering,,"absent 19 of 87 days enrolled (21.8%): severe chronic; improving: 53.3% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+65,S579415,HS-A,10,intensive,severe chronic,21.5,26,121,,,absent 26 of 121 days enrolled (21.5%): severe chronic
+66,S631133,HS-A,12,intensive,severe chronic,21.5,26,121,,,absent 26 of 121 days enrolled (21.5%): severe chronic
+67,S555084,ES-B,4,intensive,severe chronic,21.3,25.5,120,,,absent 25.5 of 120 days enrolled (21.3%): severe chronic; 6 school days absent in a row
+68,S583888,ES-C,3,intensive,severe chronic,21.3,25.5,120,,,absent 25.5 of 120 days enrolled (21.3%): severe chronic
+69,S155628,HS-A,9,intensive,severe chronic,20.7,25,121,,,absent 25 of 121 days enrolled (20.7%): severe chronic; 21 of 25 absences on a Monday or Friday
+70,S175885,HS-A,11,intensive,severe chronic,20.7,25,121,,,absent 25 of 121 days enrolled (20.7%): severe chronic
+71,S297497,MS-A,7,intensive,severe chronic,20.7,25,121,,,absent 25 of 121 days enrolled (20.7%): severe chronic
+72,S448525,HS-A,9,intensive,severe chronic,20.7,25,121,,,absent 25 of 121 days enrolled (20.7%): severe chronic
+73,S780777,MS-A,8,intensive,severe chronic,20.7,25,121,,,absent 25 of 121 days enrolled (20.7%): severe chronic
+74,S362388,ES-B,1,intensive,severe chronic,20.4,24.5,120,,,absent 24.5 of 120 days enrolled (20.4%): severe chronic; 5 school days absent in a row
+75,S357672,MS-A,8,intensive,severe chronic,20,3,15,,,absent 3 of 15 days enrolled (20%): severe chronic
+76,S399205,MS-A,7,intensive,severe chronic,20,2,10,,,absent 2 of 10 days enrolled (20%): severe chronic
+77,S460051,ES-C,4,intensive,severe chronic,20,24,120,,,absent 24 of 120 days enrolled (20%): severe chronic
+78,S463008,ES-C,4,intensive,severe chronic,20,24,120,,,absent 24 of 120 days enrolled (20%): severe chronic
+79,S537817,ES-C,K,intensive,severe chronic,20,24,120,,,absent 24 of 120 days enrolled (20%): severe chronic
+80,S809539,ES-A,1,intensive,severe chronic,20,24,120,recovering,,"absent 24 of 120 days enrolled (20%): severe chronic; improving: 40% in the first 30 school days, 5.1% in the last 20; 7 school days absent in a row"
+81,S965164,ES-C,1,intensive,severe chronic,20,24,120,,,absent 24 of 120 days enrolled (20%): severe chronic
+82,S435518,HS-A,10,early outreach,moderate chronic,19.8,24,121,rising,,absent 24 of 121 days enrolled (19.8%): moderate chronic; rising: 30% in the last 20 school days vs 17.8% before; 7 school days absent in a row
+83,S641006,HS-A,12,early outreach,moderate chronic,19.8,24,121,rising,,absent 24 of 121 days enrolled (19.8%): moderate chronic; rising: 30% in the last 20 school days vs 17.8% before
+84,S449557,MS-A,6,early outreach,moderate chronic,19.4,23.5,121,rising,,absent 23.5 of 121 days enrolled (19.4%): moderate chronic; rising: 40% in the last 20 school days vs 15.3% before
+85,S296037,ES-A,1,early outreach,moderate chronic,19.2,23,120,rising,,absent 23 of 120 days enrolled (19.2%): moderate chronic; rising: 51.3% in the last 20 school days vs 12.9% before
+86,S515664,ES-A,5,early outreach,moderate chronic,19.1,22.5,118,rising,,absent 22.5 of 118 days enrolled (19.1%): moderate chronic; rising: 48.7% in the last 20 school days vs 13.2% before
+87,S003431,ES-C,3,early outreach,moderate chronic,18.8,22.5,120,rising,,absent 22.5 of 120 days enrolled (18.8%): moderate chronic; rising: 38.5% in the last 20 school days vs 14.9% before
+88,S991537,AP-A,10,early outreach,moderate chronic,18.6,22.5,121,rising,,absent 22.5 of 121 days enrolled (18.6%): moderate chronic; rising: 35% in the last 20 school days vs 15.3% before
+89,S339777,ES-C,2,early outreach,moderate chronic,18.3,22,120,rising,,absent 22 of 120 days enrolled (18.3%): moderate chronic; rising: 28.2% in the last 20 school days vs 16.4% before; 17 of 23 absences on a Monday or Friday
+90,S085508,HS-A,11,early outreach,moderate chronic,18.2,22,121,rising,,absent 22 of 121 days enrolled (18.2%): moderate chronic; rising: 35% in the last 20 school days vs 14.9% before
+91,S181963,ES-B,K,early outreach,moderate chronic,17.5,21,120,rising,,absent 21 of 120 days enrolled (17.5%): moderate chronic; rising: 30.8% in the last 20 school days vs 14.9% before
+92,S852563,HS-A,11,early outreach,moderate chronic,17.4,21,121,rising,,absent 21 of 121 days enrolled (17.4%): moderate chronic; rising: 30% in the last 20 school days vs 14.9% before
+93,S043774,ES-C,K,early outreach,moderate chronic,17.1,20.5,120,rising,,absent 20.5 of 120 days enrolled (17.1%): moderate chronic; rising: 25.6% in the last 20 school days vs 15.4% before
+94,S786111,ES-B,3,early outreach,moderate chronic,17.1,20.5,120,rising,,absent 20.5 of 120 days enrolled (17.1%): moderate chronic; rising: 25.6% in the last 20 school days vs 15.4% before
+95,S796177,MS-A,8,early outreach,moderate chronic,16.9,20.5,121,rising,,absent 20.5 of 121 days enrolled (16.9%): moderate chronic; rising: 35% in the last 20 school days vs 13.4% before
+96,S065831,HS-A,10,early outreach,moderate chronic,16.5,20,121,rising,,absent 20 of 121 days enrolled (16.5%): moderate chronic; rising: 30% in the last 20 school days vs 13.9% before
+97,S558806,HS-A,10,early outreach,moderate chronic,16.5,20,121,rising,,absent 20 of 121 days enrolled (16.5%): moderate chronic; rising: 25% in the last 20 school days vs 14.9% before
+98,S779876,HS-A,10,early outreach,moderate chronic,16.5,20,121,rising,,absent 20 of 121 days enrolled (16.5%): moderate chronic; rising: 25% in the last 20 school days vs 14.9% before; 15 of 20 absences on a Monday or Friday
+99,S152384,HS-A,11,early outreach,moderate chronic,16.1,19.5,121,rising,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic; rising: 30% in the last 20 school days vs 13.4% before; 18 of 20 absences on a Monday or Friday
+100,S437925,HS-A,9,early outreach,moderate chronic,16.1,19.5,121,rising,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic; rising: 25% in the last 20 school days vs 14.4% before; 19 of 20 absences on a Monday or Friday
+101,S719499,HS-A,10,early outreach,moderate chronic,16.1,19.5,121,rising,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic; rising: 25% in the last 20 school days vs 14.4% before
+102,S830337,HS-A,11,early outreach,moderate chronic,16.1,19.5,121,rising,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic; rising: 30% in the last 20 school days vs 13.4% before; 5 school days absent in a row
+103,S941463,HS-A,11,early outreach,moderate chronic,16.1,19.5,121,rising,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic; rising: 37.5% in the last 20 school days vs 11.9% before; 5 school days absent in a row
+104,S761318,ES-C,2,early outreach,moderate chronic,15.8,19,120,rising,,absent 19 of 120 days enrolled (15.8%): moderate chronic; rising: 25.6% in the last 20 school days vs 13.9% before
+105,S630517,MS-A,8,early outreach,moderate chronic,15.7,19,121,rising,,absent 19 of 121 days enrolled (15.7%): moderate chronic; rising: 35% in the last 20 school days vs 11.9% before
+106,S673087,HS-A,9,early outreach,moderate chronic,15.7,19,121,rising,,absent 19 of 121 days enrolled (15.7%): moderate chronic; rising: 27.5% in the last 20 school days vs 13.4% before; 18 of 20 absences on a Monday or Friday
+107,S989272,MS-A,8,early outreach,moderate chronic,15.7,19,121,rising,,absent 19 of 121 days enrolled (15.7%): moderate chronic; rising: 30% in the last 20 school days vs 12.9% before
+108,S197381,ES-B,4,early outreach,moderate chronic,15.4,18.5,120,rising,,absent 18.5 of 120 days enrolled (15.4%): moderate chronic; rising: 25.6% in the last 20 school days vs 13.4% before
+109,S277603,ES-A,5,early outreach,moderate chronic,15.4,18.5,120,rising,,absent 18.5 of 120 days enrolled (15.4%): moderate chronic; rising: 43.6% in the last 20 school days vs 10% before; 6 school days absent in a row
+110,S077062,HS-A,11,early outreach,moderate chronic,15.3,18.5,121,rising,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic; rising: 25% in the last 20 school days vs 13.4% before
+111,S464118,HS-A,12,early outreach,moderate chronic,15.3,18.5,121,rising,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic; rising: 25% in the last 20 school days vs 13.4% before; 14 of 19 absences on a Monday or Friday
+112,S628589,HS-A,10,early outreach,moderate chronic,15.3,18.5,121,rising,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic; rising: 30% in the last 20 school days vs 12.4% before
+113,S896932,HS-A,12,early outreach,moderate chronic,15.3,18.5,121,rising,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic; rising: 25% in the last 20 school days vs 13.4% before
+114,S146862,AP-A,10,early outreach,moderate chronic,15.1,18,119,rising,,absent 18 of 119 days enrolled (15.1%): moderate chronic; rising: 25% in the last 20 school days vs 13.1% before; 13 of 18 absences on a Monday or Friday
+115,S437897,ES-A,2,early outreach,moderate chronic,15,18,120,rising,,absent 18 of 120 days enrolled (15%): moderate chronic; rising: 35.9% in the last 20 school days vs 10.9% before
+116,S804556,HS-A,11,early outreach,moderate chronic,14.9,18,121,rising,,absent 18 of 121 days enrolled (14.9%): moderate chronic; rising: 45% in the last 20 school days vs 8.9% before; 9 school days absent in a row
+117,S461729,ES-B,K,early outreach,moderate chronic,14.2,17,120,rising,,absent 17 of 120 days enrolled (14.2%): moderate chronic; rising: 25.6% in the last 20 school days vs 11.9% before; 5 school days absent in a row
+118,S791268,HS-A,10,early outreach,moderate chronic,14.1,10,71,rising,,absent 10 of 71 days enrolled (14.1%): moderate chronic; rising: 25% in the last 20 school days vs 9.8% before
+119,S128628,HS-A,11,early outreach,moderate chronic,14,17,121,rising,,absent 17 of 121 days enrolled (14%): moderate chronic; rising: 25% in the last 20 school days vs 11.9% before
+120,S232164,AP-A,11,early outreach,moderate chronic,14,17,121,rising,,absent 17 of 121 days enrolled (14%): moderate chronic; rising: 25% in the last 20 school days vs 11.9% before
+121,S259012,HS-A,10,early outreach,moderate chronic,14,17,121,rising,,absent 17 of 121 days enrolled (14%): moderate chronic; rising: 25% in the last 20 school days vs 11.9% before
+122,S292482,HS-A,10,early outreach,moderate chronic,14,17,121,rising,,absent 17 of 121 days enrolled (14%): moderate chronic; rising: 25% in the last 20 school days vs 11.9% before
+123,S748847,HS-A,10,early outreach,moderate chronic,14,17,121,rising,,absent 17 of 121 days enrolled (14%): moderate chronic; rising: 25% in the last 20 school days vs 11.9% before
+124,S274912,ES-C,4,early outreach,moderate chronic,13.8,16.5,120,rising,,absent 16.5 of 120 days enrolled (13.8%): moderate chronic; rising: 46.2% in the last 20 school days vs 7.5% before
+125,S514295,MS-A,6,early outreach,moderate chronic,13.6,16.5,121,rising,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; rising: 55% in the last 20 school days vs 5.4% before; 10 school days absent in a row
+126,S894958,HS-A,11,early outreach,moderate chronic,13.6,16.5,121,rising,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; rising: 25% in the last 20 school days vs 11.4% before
+127,S900852,HS-A,10,early outreach,moderate chronic,13.6,16.5,121,rising,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; rising: 25% in the last 20 school days vs 11.4% before
+128,S071404,ES-C,K,early outreach,moderate chronic,13.3,16,120,rising,,absent 16 of 120 days enrolled (13.3%): moderate chronic; rising: 30.8% in the last 20 school days vs 10% before; 14 of 16 absences on a Monday or Friday
+129,S875109,ES-B,1,early outreach,moderate chronic,13.3,16,120,rising,,absent 16 of 120 days enrolled (13.3%): moderate chronic; rising: 41% in the last 20 school days vs 8% before
+130,S200237,HS-A,9,early outreach,moderate chronic,13.2,16,121,rising,,absent 16 of 121 days enrolled (13.2%): moderate chronic; rising: 30% in the last 20 school days vs 9.9% before
+131,S247779,MS-A,8,early outreach,moderate chronic,13.2,16,121,rising,,absent 16 of 121 days enrolled (13.2%): moderate chronic; rising: 25% in the last 20 school days vs 10.9% before
+132,S707654,HS-A,9,early outreach,moderate chronic,13.2,16,121,rising,,absent 16 of 121 days enrolled (13.2%): moderate chronic; rising: 25% in the last 20 school days vs 10.9% before
+133,S834216,HS-A,10,early outreach,moderate chronic,13.2,16,121,rising,,absent 16 of 121 days enrolled (13.2%): moderate chronic; rising: 25% in the last 20 school days vs 10.9% before
+134,S529054,ES-C,4,early outreach,moderate chronic,12.9,15.5,120,rising,,absent 15.5 of 120 days enrolled (12.9%): moderate chronic; rising: 28.2% in the last 20 school days vs 10% before; 13 of 16 absences on a Monday or Friday
+135,S012812,HS-A,12,early outreach,moderate chronic,12.4,15,121,rising,,absent 15 of 121 days enrolled (12.4%): moderate chronic; rising: 25% in the last 20 school days vs 9.9% before; 14 of 15 absences on a Monday or Friday
+136,S210575,HS-A,9,early outreach,moderate chronic,12.4,15,121,rising,,absent 15 of 121 days enrolled (12.4%): moderate chronic; rising: 25% in the last 20 school days vs 9.9% before
+137,S696001,HS-A,11,early outreach,moderate chronic,12.4,15,121,rising,,absent 15 of 121 days enrolled (12.4%): moderate chronic; rising: 30% in the last 20 school days vs 8.9% before; 14 of 15 absences on a Monday or Friday
+138,S910248,AP-A,11,early outreach,moderate chronic,12.4,15,121,rising,,absent 15 of 121 days enrolled (12.4%): moderate chronic; rising: 25% in the last 20 school days vs 9.9% before; 12 of 15 absences on a Monday or Friday
+139,S280754,ES-C,K,early outreach,moderate chronic,12.1,14.5,120,rising,,absent 14.5 of 120 days enrolled (12.1%): moderate chronic; rising: 25.6% in the last 20 school days vs 9.5% before
+140,S999648,ES-A,1,early outreach,moderate chronic,12.1,14.5,120,rising,,absent 14.5 of 120 days enrolled (12.1%): moderate chronic; rising: 20.5% in the last 20 school days vs 10.4% before; 13 of 15 absences on a Monday or Friday
+141,S613198,MS-A,8,early outreach,moderate chronic,12,14.5,121,rising,,absent 14.5 of 121 days enrolled (12%): moderate chronic; rising: 30% in the last 20 school days vs 8.4% before
+142,S877765,MS-A,7,early outreach,moderate chronic,11.8,5,42.5,rising,,absent 5 of 42.5 days enrolled (11.8%): moderate chronic; rising: 20% in the last 20 school days vs 4.4% before
+143,S117285,ES-A,1,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 25.6% in the last 20 school days vs 9% before
+144,S235574,ES-B,5,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 23.1% in the last 20 school days vs 9.5% before
+145,S275733,ES-B,2,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 28.2% in the last 20 school days vs 8.5% before
+146,S456189,ES-A,4,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 25.6% in the last 20 school days vs 9% before; 15 of 15 absences on a Monday or Friday
+147,S641477,ES-A,3,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 20.5% in the last 20 school days vs 10% before
+148,S989753,ES-B,5,early outreach,moderate chronic,11.7,14,120,rising,,absent 14 of 120 days enrolled (11.7%): moderate chronic; rising: 20.5% in the last 20 school days vs 10% before; 12 of 14 absences on a Monday or Friday
+149,S042746,MS-A,8,early outreach,moderate chronic,11.6,14,121,rising,,absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 20% in the last 20 school days vs 9.9% before
+150,S132386,HS-A,11,early outreach,moderate chronic,11.6,14,121,rising,,absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 40% in the last 20 school days vs 5.9% before; 7 school days absent in a row
+151,S545353,HS-A,10,early outreach,moderate chronic,11.6,14,121,rising,,absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 20% in the last 20 school days vs 9.9% before
+152,S581211,MS-A,6,early outreach,moderate chronic,11.6,14,121,rising,suspension review,"absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 20% in the last 20 school days vs 9.9% before; 9 of 14 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+153,S792498,HS-A,12,early outreach,moderate chronic,11.6,14,121,rising,,absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 25% in the last 20 school days vs 8.9% before
+154,S900570,HS-A,12,early outreach,moderate chronic,11.6,14,121,rising,,absent 14 of 121 days enrolled (11.6%): moderate chronic; rising: 35% in the last 20 school days vs 6.9% before
+155,S884500,MS-A,6,early outreach,moderate chronic,11.5,9,78,rising,,absent 9 of 78 days enrolled (11.5%): moderate chronic; rising: 40% in the last 20 school days vs 1.7% before; 6 school days absent in a row
+156,S025746,ES-C,3,early outreach,moderate chronic,11.4,12.5,110,rising,,absent 12.5 of 110 days enrolled (11.4%): moderate chronic; rising: 46.2% in the last 20 school days vs 3.9% before; 8 school days absent in a row
+157,S382258,ES-B,2,early outreach,moderate chronic,11.3,13.5,120,rising,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic; rising: 23.1% in the last 20 school days vs 9% before; 6 school days absent in a row
+158,S411965,MS-A,7,early outreach,moderate chronic,11.3,9,80,rising,,absent 9 of 80 days enrolled (11.3%): moderate chronic; rising: 20% in the last 20 school days vs 8.3% before
+159,S546626,ES-B,1,early outreach,moderate chronic,11.3,13.5,120,rising,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic; rising: 25.6% in the last 20 school days vs 8.5% before; 12 of 14 absences on a Monday or Friday
+160,S653599,ES-B,1,early outreach,moderate chronic,11.3,13.5,120,rising,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic; rising: 28.2% in the last 20 school days vs 8% before
+161,S075103,HS-A,9,early outreach,moderate chronic,11.2,13.5,121,rising,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic; rising: 30% in the last 20 school days vs 7.4% before; 6 school days absent in a row
+162,S543965,MS-A,6,early outreach,moderate chronic,11.2,13.5,121,rising,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic; rising: 20% in the last 20 school days vs 9.4% before
+163,S722998,MS-A,8,early outreach,moderate chronic,11.2,13.5,121,rising,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic; rising: 25% in the last 20 school days vs 8.4% before
+164,S920469,MS-A,7,early outreach,moderate chronic,11.2,13.5,121,rising,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic; rising: 20% in the last 20 school days vs 9.4% before
+165,S184096,ES-C,K,early outreach,moderate chronic,11,13.3,120,rising,,absent 13.3 of 120 days enrolled (11%): moderate chronic; rising: 25.6% in the last 20 school days vs 8.2% before
+166,S208378,HS-A,12,early outreach,moderate chronic,11,13.3,121,rising,,absent 13.3 of 121 days enrolled (11%): moderate chronic; rising: 20% in the last 20 school days vs 9.2% before
+167,S306452,MS-A,7,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 20% in the last 20 school days vs 8.9% before; 12 of 13 absences on a Monday or Friday
+168,S360855,MS-A,7,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 30% in the last 20 school days vs 6.9% before; 6 school days absent in a row
+169,S380272,HS-A,9,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 20% in the last 20 school days vs 8.9% before
+170,S560330,HS-A,10,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 20% in the last 20 school days vs 8.9% before; 13 of 13 absences on a Monday or Friday
+171,S713869,MS-A,6,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 20% in the last 20 school days vs 8.9% before
+172,S764676,HS-A,11,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 25% in the last 20 school days vs 7.9% before; 10 of 14 absences on a Monday or Friday
+173,S805213,MS-A,7,early outreach,moderate chronic,10.7,13,121,rising,,absent 13 of 121 days enrolled (10.7%): moderate chronic; rising: 40% in the last 20 school days vs 5% before; 7 school days absent in a row
+174,S420645,MS-A,8,early outreach,moderate chronic,10.5,9,86,rising,,absent 9 of 86 days enrolled (10.5%): moderate chronic; rising: 20% in the last 20 school days vs 7.6% before
+175,S023577,ES-B,K,early outreach,moderate chronic,10.4,12.5,120,rising,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; rising: 23.1% in the last 20 school days vs 8% before
+176,S601049,ES-C,5,early outreach,moderate chronic,10.4,12.5,120,rising,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; rising: 20.5% in the last 20 school days vs 8.5% before
+177,S720156,ES-C,4,early outreach,moderate chronic,10.4,12.5,120,rising,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; rising: 20.5% in the last 20 school days vs 8.5% before
+178,S150865,HS-A,11,early outreach,moderate chronic,10.3,12.5,121,rising,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic; rising: 20% in the last 20 school days vs 8.4% before
+179,S875800,HS-A,11,early outreach,moderate chronic,10.3,12.5,121,rising,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic; rising: 22.5% in the last 20 school days vs 7.9% before
+180,S694552,ES-A,K,early outreach,moderate chronic,10.3,10.5,102,rising,,absent 10.5 of 102 days enrolled (10.3%): moderate chronic; rising: 20.5% in the last 20 school days vs 7.9% before
+181,S876334,MS-A,6,early outreach,moderate chronic,10.2,10,98,rising,,absent 10 of 98 days enrolled (10.2%): moderate chronic; rising: 30% in the last 20 school days vs 5.1% before
+182,S190708,ES-C,4,early outreach,moderate chronic,10,12,120,rising,,absent 12 of 120 days enrolled (10%): moderate chronic; rising: 23.1% in the last 20 school days vs 7.5% before
+183,S335284,ES-C,5,early outreach,moderate chronic,10,4,40,rising,,absent 4 of 40 days enrolled (10%): moderate chronic; rising: 17.9% in the last 20 school days vs 2.4% before
+184,S387881,ES-A,K,early outreach,moderate chronic,10,12,120,rising,,absent 12 of 120 days enrolled (10%): moderate chronic; rising: 20.5% in the last 20 school days vs 8% before
+185,S747567,ES-A,1,early outreach,moderate chronic,10,12,120,rising,,absent 12 of 120 days enrolled (10%): moderate chronic; rising: 25.6% in the last 20 school days vs 7% before
+186,S049198,HS-A,12,early outreach,moderate chronic,19.8,24,121,,,absent 24 of 121 days enrolled (19.8%): moderate chronic
+187,S081472,HS-A,9,early outreach,moderate chronic,19.8,24,121,,,absent 24 of 121 days enrolled (19.8%): moderate chronic
+188,S775824,MS-A,7,early outreach,moderate chronic,19.8,24,121,,,absent 24 of 121 days enrolled (19.8%): moderate chronic
+189,S620314,MS-A,7,early outreach,moderate chronic,19.4,23.5,121,,,absent 23.5 of 121 days enrolled (19.4%): moderate chronic
+190,S729646,HS-A,10,early outreach,moderate chronic,19.4,23.5,121,,,absent 23.5 of 121 days enrolled (19.4%): moderate chronic
+191,S738900,AP-A,11,early outreach,moderate chronic,19.4,23.5,121,,,absent 23.5 of 121 days enrolled (19.4%): moderate chronic
+192,S243112,HS-A,12,early outreach,moderate chronic,19.2,23.3,121,,,absent 23.3 of 121 days enrolled (19.2%): moderate chronic
+193,S757054,ES-A,2,early outreach,moderate chronic,19.2,23,120,,,absent 23 of 120 days enrolled (19.2%): moderate chronic
+194,S570654,HS-A,10,early outreach,moderate chronic,19,4,21,,,absent 4 of 21 days enrolled (19%): moderate chronic
+195,S099932,MS-A,8,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+196,S396130,HS-A,11,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+197,S470631,HS-A,12,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+198,S534886,HS-A,10,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+199,S697955,MS-A,6,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic; 19 of 23 absences on a Monday or Friday
+200,S872049,HS-A,11,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+201,S947188,MS-A,8,early outreach,moderate chronic,19,23,121,,,absent 23 of 121 days enrolled (19%): moderate chronic
+202,S452285,AP-A,12,early outreach,moderate chronic,18.9,22.5,119,,,absent 22.5 of 119 days enrolled (18.9%): moderate chronic
+203,S341362,HS-A,10,early outreach,moderate chronic,18.8,19.5,104,,,absent 19.5 of 104 days enrolled (18.8%): moderate chronic
+204,S297558,HS-A,9,early outreach,moderate chronic,18.6,22.5,121,,,absent 22.5 of 121 days enrolled (18.6%): moderate chronic
+205,S384781,AP-A,9,early outreach,moderate chronic,18.6,22.5,121,,,absent 22.5 of 121 days enrolled (18.6%): moderate chronic
+206,S928226,HS-A,9,early outreach,moderate chronic,18.6,22.5,121,,,absent 22.5 of 121 days enrolled (18.6%): moderate chronic
+207,S971307,HS-A,10,early outreach,moderate chronic,18.6,22.5,121,,,absent 22.5 of 121 days enrolled (18.6%): moderate chronic
+208,S394231,ES-C,3,early outreach,moderate chronic,18.6,9,48.5,,,absent 9 of 48.5 days enrolled (18.6%): moderate chronic
+209,S688878,HS-A,10,early outreach,moderate chronic,18.3,20,109,,,absent 20 of 109 days enrolled (18.3%): moderate chronic; 16 of 20 absences on a Monday or Friday
+210,S274970,ES-C,1,early outreach,moderate chronic,18.3,22,120,,,absent 22 of 120 days enrolled (18.3%): moderate chronic; 16 of 22 absences on a Monday or Friday
+211,S591397,ES-B,4,early outreach,moderate chronic,18.3,22,120,,,absent 22 of 120 days enrolled (18.3%): moderate chronic; 20 of 22 absences on a Monday or Friday
+212,S186401,HS-A,11,early outreach,moderate chronic,18.2,22,121,,,absent 22 of 121 days enrolled (18.2%): moderate chronic
+213,S702467,HS-A,11,early outreach,moderate chronic,18.2,22,121,,,absent 22 of 121 days enrolled (18.2%): moderate chronic
+214,S756191,HS-A,9,early outreach,moderate chronic,18.2,22,121,,,absent 22 of 121 days enrolled (18.2%): moderate chronic; 17 of 23 absences on a Monday or Friday
+215,S838077,MS-A,7,early outreach,moderate chronic,18.2,22,121,,,absent 22 of 121 days enrolled (18.2%): moderate chronic
+216,S843445,HS-A,10,early outreach,moderate chronic,18.2,18,99,,,absent 18 of 99 days enrolled (18.2%): moderate chronic
+217,S303495,AP-A,10,early outreach,moderate chronic,18,21.5,119.5,,,absent 21.5 of 119.5 days enrolled (18%): moderate chronic
+218,S529500,AP-A,12,early outreach,moderate chronic,17.9,21.5,120,,,absent 21.5 of 120 days enrolled (17.9%): moderate chronic
+219,S610118,ES-C,K,early outreach,moderate chronic,17.9,21.5,120,,,absent 21.5 of 120 days enrolled (17.9%): moderate chronic
+220,S970180,ES-B,4,early outreach,moderate chronic,17.8,4,22.5,,,absent 4 of 22.5 days enrolled (17.8%): moderate chronic
+221,S026349,HS-A,9,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic; 17 of 22 absences on a Monday or Friday
+222,S131208,MS-A,7,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic
+223,S392349,AP-A,9,early outreach,moderate chronic,17.8,21.5,121,recovering,,"absent 21.5 of 121 days enrolled (17.8%): moderate chronic; improving: 18.3% in the first 30 school days, 5% in the last 20"
+224,S558824,AP-A,10,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic
+225,S677323,HS-A,11,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic
+226,S678621,HS-A,12,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic
+227,S933777,HS-A,10,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic; 16 of 22 absences on a Monday or Friday
+228,S962626,HS-A,9,early outreach,moderate chronic,17.8,21.5,121,,,absent 21.5 of 121 days enrolled (17.8%): moderate chronic
+229,S141109,ES-A,5,early outreach,moderate chronic,17.6,21,119,,,absent 21 of 119 days enrolled (17.6%): moderate chronic
+230,S123121,ES-A,1,early outreach,moderate chronic,17.4,20.5,118,,,absent 20.5 of 118 days enrolled (17.4%): moderate chronic
+231,S163042,MS-A,6,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic
+232,S314048,HS-A,10,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic; 15 of 21 absences on a Monday or Friday
+233,S317157,HS-A,11,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic
+234,S500994,MS-A,7,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic
+235,S791582,MS-A,8,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic; 15 of 21 absences on a Monday or Friday
+236,S844163,HS-A,12,early outreach,moderate chronic,17.4,21,121,,,absent 21 of 121 days enrolled (17.4%): moderate chronic
+237,S975039,MS-A,8,early outreach,moderate chronic,17.1,9,52.5,,,absent 9 of 52.5 days enrolled (17.1%): moderate chronic
+238,S087633,ES-B,2,early outreach,moderate chronic,17.1,20.5,120,,,absent 20.5 of 120 days enrolled (17.1%): moderate chronic; 19 of 21 absences on a Monday or Friday
+239,S211668,ES-C,3,early outreach,moderate chronic,17.1,20.5,120,,,absent 20.5 of 120 days enrolled (17.1%): moderate chronic
+240,S339965,ES-C,K,early outreach,moderate chronic,17.1,20.5,120,,,absent 20.5 of 120 days enrolled (17.1%): moderate chronic; 6 school days absent in a row
+241,S472828,HS-A,9,early outreach,moderate chronic,16.9,20.5,121,,,absent 20.5 of 121 days enrolled (16.9%): moderate chronic
+242,S515644,HS-A,12,early outreach,moderate chronic,16.9,20.5,121,,,absent 20.5 of 121 days enrolled (16.9%): moderate chronic
+243,S771969,MS-A,6,early outreach,moderate chronic,16.9,20.5,121,,,absent 20.5 of 121 days enrolled (16.9%): moderate chronic
+244,S967403,HS-A,10,early outreach,moderate chronic,16.9,20.5,121,,,absent 20.5 of 121 days enrolled (16.9%): moderate chronic; 17 of 21 absences on a Monday or Friday
+245,S060031,ES-C,2,early outreach,moderate chronic,16.7,20,120,,,absent 20 of 120 days enrolled (16.7%): moderate chronic
+246,S823229,MS-A,6,early outreach,moderate chronic,16.7,5,30,,,absent 5 of 30 days enrolled (16.7%): moderate chronic
+247,S083845,AP-A,11,early outreach,moderate chronic,16.6,19.8,119,,,absent 19.8 of 119 days enrolled (16.6%): moderate chronic
+248,S204762,HS-A,9,early outreach,moderate chronic,16.5,20,121,recovering,,"absent 20 of 121 days enrolled (16.5%): moderate chronic; improving: 36.7% in the first 30 school days, 5% in the last 20; 7 school days absent in a row"
+249,S298587,HS-A,10,early outreach,moderate chronic,16.5,20,121,,,absent 20 of 121 days enrolled (16.5%): moderate chronic
+250,S813416,HS-A,12,early outreach,moderate chronic,16.5,20,121,recovering,,"absent 20 of 121 days enrolled (16.5%): moderate chronic; improving: 23.3% in the first 30 school days, 5% in the last 20"
+251,S873448,HS-A,10,early outreach,moderate chronic,16.5,20,121,,,absent 20 of 121 days enrolled (16.5%): moderate chronic; 17 of 20 absences on a Monday or Friday
+252,S878216,HS-A,10,early outreach,moderate chronic,16.5,20,121,,,absent 20 of 121 days enrolled (16.5%): moderate chronic
+253,S115751,ES-B,2,early outreach,moderate chronic,16.3,19.5,120,,,absent 19.5 of 120 days enrolled (16.3%): moderate chronic
+254,S158130,ES-A,K,early outreach,moderate chronic,16.3,19.5,120,recovering,,"absent 19.5 of 120 days enrolled (16.3%): moderate chronic; improving: 18.3% in the first 30 school days, 5.1% in the last 20; 17 of 20 absences on a Monday or Friday"
+255,S681362,ES-C,K,early outreach,moderate chronic,16.3,19.5,120,,,absent 19.5 of 120 days enrolled (16.3%): moderate chronic
+256,S114361,HS-A,9,early outreach,moderate chronic,16.1,19.5,121,,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic
+257,S504432,MS-A,8,early outreach,moderate chronic,16.1,19.5,121,,,absent 19.5 of 121 days enrolled (16.1%): moderate chronic
+258,S312774,ES-B,4,early outreach,moderate chronic,15.8,19,120,,,absent 19 of 120 days enrolled (15.8%): moderate chronic
+259,S348640,ES-A,K,early outreach,moderate chronic,15.8,19,120,,,absent 19 of 120 days enrolled (15.8%): moderate chronic
+260,S830505,ES-C,5,early outreach,moderate chronic,15.8,19,120,,,absent 19 of 120 days enrolled (15.8%): moderate chronic; 14 of 19 absences on a Monday or Friday
+261,S945329,ES-A,1,early outreach,moderate chronic,15.8,19,120,,,absent 19 of 120 days enrolled (15.8%): moderate chronic; 16 of 19 absences on a Monday or Friday
+262,S144909,HS-A,12,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic; 15 of 20 absences on a Monday or Friday
+263,S331441,HS-A,12,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic
+264,S486181,HS-A,10,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic; 7 school days absent in a row
+265,S673560,HS-A,10,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic; 14 of 19 absences on a Monday or Friday
+266,S679160,HS-A,9,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic
+267,S786169,HS-A,11,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic; 14 of 19 absences on a Monday or Friday
+268,S947735,HS-A,10,early outreach,moderate chronic,15.7,19,121,,,absent 19 of 121 days enrolled (15.7%): moderate chronic; 14 of 19 absences on a Monday or Friday
+269,S976413,ES-A,2,early outreach,moderate chronic,15.5,10,64.5,,,absent 10 of 64.5 days enrolled (15.5%): moderate chronic; 8 of 11 absences on a Monday or Friday
+270,S011969,ES-A,3,early outreach,moderate chronic,15.4,18.5,120,,,absent 18.5 of 120 days enrolled (15.4%): moderate chronic; 18 of 20 absences on a Monday or Friday
+271,S337194,ES-B,3,early outreach,moderate chronic,15.4,18.5,120,,,absent 18.5 of 120 days enrolled (15.4%): moderate chronic
+272,S934817,ES-C,2,early outreach,moderate chronic,15.4,18.5,120,,,absent 18.5 of 120 days enrolled (15.4%): moderate chronic; 14 of 19 absences on a Monday or Friday
+273,S430433,MS-A,8,early outreach,moderate chronic,15.4,8,52,recovering,,"absent 8 of 52 days enrolled (15.4%): moderate chronic; improving: 26.7% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+274,S091407,MS-A,7,early outreach,moderate chronic,15.3,13,85,recovering,,"absent 13 of 85 days enrolled (15.3%): moderate chronic; improving: 33.3% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+275,S032707,HS-A,9,early outreach,moderate chronic,15.3,18.5,121,recovering,,"absent 18.5 of 121 days enrolled (15.3%): moderate chronic; improving: 40% in the first 30 school days, 0% in the last 20"
+276,S310751,HS-A,12,early outreach,moderate chronic,15.3,18.5,121,,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic
+277,S855658,HS-A,10,early outreach,moderate chronic,15.3,18.5,121,,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic; 17 of 19 absences on a Monday or Friday
+278,S980283,MS-A,6,early outreach,moderate chronic,15.3,18.5,121,,,absent 18.5 of 121 days enrolled (15.3%): moderate chronic
+279,S474217,ES-C,4,early outreach,moderate chronic,15.2,18.3,120,,,absent 18.3 of 120 days enrolled (15.2%): moderate chronic
+280,S318694,HS-A,11,early outreach,moderate chronic,15.1,18.3,121,,,absent 18.3 of 121 days enrolled (15.1%): moderate chronic; 6 school days absent in a row
+281,S100684,ES-C,K,early outreach,moderate chronic,15,18,120,,,absent 18 of 120 days enrolled (15%): moderate chronic
+282,S132998,ES-B,K,early outreach,moderate chronic,15,18,120,,,absent 18 of 120 days enrolled (15%): moderate chronic; 14 of 19 absences on a Monday or Friday
+283,S617851,ES-A,4,early outreach,moderate chronic,15,18,120,,,absent 18 of 120 days enrolled (15%): moderate chronic
+284,S845133,ES-A,5,early outreach,moderate chronic,15,18,120,,,absent 18 of 120 days enrolled (15%): moderate chronic
+285,S029753,HS-A,9,early outreach,moderate chronic,14.9,18,121,,,absent 18 of 121 days enrolled (14.9%): moderate chronic
+286,S182939,MS-A,8,early outreach,moderate chronic,14.9,18,121,,,absent 18 of 121 days enrolled (14.9%): moderate chronic; 6 school days absent in a row
+287,S829676,HS-A,11,early outreach,moderate chronic,14.9,18,121,,,absent 18 of 121 days enrolled (14.9%): moderate chronic
+288,S939289,HS-A,11,early outreach,moderate chronic,14.9,18,121,,,absent 18 of 121 days enrolled (14.9%): moderate chronic; 5 school days absent in a row
+289,S123195,ES-A,1,early outreach,moderate chronic,14.8,17.8,120,,,absent 17.8 of 120 days enrolled (14.8%): moderate chronic; 18 of 19 absences on a Monday or Friday
+290,S954377,ES-A,3,early outreach,moderate chronic,14.6,3,20.5,,,absent 3 of 20.5 days enrolled (14.6%): moderate chronic
+291,S135315,ES-A,4,early outreach,moderate chronic,14.6,17.5,120,,,absent 17.5 of 120 days enrolled (14.6%): moderate chronic; 18 of 18 absences on a Monday or Friday
+292,S331228,ES-C,1,early outreach,moderate chronic,14.6,17.5,120,,,absent 17.5 of 120 days enrolled (14.6%): moderate chronic; 5 school days absent in a row
+293,S652336,HS-A,11,early outreach,moderate chronic,14.5,17.5,121,,,absent 17.5 of 121 days enrolled (14.5%): moderate chronic
+294,S683047,HS-A,11,early outreach,moderate chronic,14.5,17.5,121,,,absent 17.5 of 121 days enrolled (14.5%): moderate chronic; 6 school days absent in a row
+295,S694332,HS-A,12,early outreach,moderate chronic,14.5,17.5,121,recovering,,"absent 17.5 of 121 days enrolled (14.5%): moderate chronic; improving: 16.7% in the first 30 school days, 5% in the last 20"
+296,S886414,MS-A,6,early outreach,moderate chronic,14.5,17.5,121,,,absent 17.5 of 121 days enrolled (14.5%): moderate chronic
+297,S787285,HS-A,11,early outreach,moderate chronic,14.2,13.5,95,,,absent 13.5 of 95 days enrolled (14.2%): moderate chronic; 8 school days absent in a row
+298,S200262,ES-C,3,early outreach,moderate chronic,14.2,17,120,,,absent 17 of 120 days enrolled (14.2%): moderate chronic; 14 of 17 absences on a Monday or Friday
+299,S742063,ES-A,4,early outreach,moderate chronic,14.2,17,120,,,absent 17 of 120 days enrolled (14.2%): moderate chronic; 13 of 17 absences on a Monday or Friday
+300,S016352,HS-A,12,early outreach,moderate chronic,14,17,121,recovering,,"absent 17 of 121 days enrolled (14%): moderate chronic; improving: 30% in the first 30 school days, 5% in the last 20"
+301,S130651,MS-A,6,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+302,S186998,MS-A,7,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic; 14 of 17 absences on a Monday or Friday
+303,S190125,HS-A,12,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+304,S245684,HS-A,10,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+305,S296309,MS-A,6,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+306,S471176,AP-A,11,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+307,S587060,HS-A,9,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+308,S636767,MS-A,6,early outreach,moderate chronic,14,17,121,,,absent 17 of 121 days enrolled (14%): moderate chronic
+309,S818694,HS-A,12,early outreach,moderate chronic,14,17,121,recovering,,"absent 17 of 121 days enrolled (14%): moderate chronic; improving: 36.7% in the first 30 school days, 0% in the last 20; 12 of 17 absences on a Monday or Friday"
+310,S093300,MS-A,6,early outreach,moderate chronic,13.9,11.5,83,,,absent 11.5 of 83 days enrolled (13.9%): moderate chronic; 5 school days absent in a row
+311,S343803,ES-B,1,early outreach,moderate chronic,13.8,16.5,120,,,absent 16.5 of 120 days enrolled (13.8%): moderate chronic
+312,S371873,ES-A,5,early outreach,moderate chronic,13.8,16.5,120,,,absent 16.5 of 120 days enrolled (13.8%): moderate chronic
+313,S535132,ES-C,K,early outreach,moderate chronic,13.8,16.5,120,recovering,,"absent 16.5 of 120 days enrolled (13.8%): moderate chronic; improving: 21.7% in the first 30 school days, 0% in the last 20; 12 of 17 absences on a Monday or Friday"
+314,S787437,HS-A,12,early outreach,moderate chronic,13.7,11.5,84,,,absent 11.5 of 84 days enrolled (13.7%): moderate chronic
+315,S113534,HS-A,10,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+316,S128467,HS-A,11,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+317,S221663,HS-A,11,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+318,S250672,MS-A,8,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; 12 of 17 absences on a Monday or Friday
+319,S287398,HS-A,12,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; 13 of 17 absences on a Monday or Friday
+320,S550770,MS-A,8,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+321,S580440,MS-A,8,early outreach,moderate chronic,13.6,16.5,121,recovering,,"absent 16.5 of 121 days enrolled (13.6%): moderate chronic; improving: 26.7% in the first 30 school days, 5% in the last 20; 8 school days absent in a row"
+322,S624971,HS-A,10,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic; 15 of 18 absences on a Monday or Friday
+323,S799895,HS-A,12,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+324,S898386,HS-A,12,early outreach,moderate chronic,13.6,16.5,121,,,absent 16.5 of 121 days enrolled (13.6%): moderate chronic
+325,S947314,HS-A,12,early outreach,moderate chronic,13.4,16.3,121,,,absent 16.3 of 121 days enrolled (13.4%): moderate chronic
+326,S221239,ES-B,4,early outreach,moderate chronic,13.4,13.5,101,,,absent 13.5 of 101 days enrolled (13.4%): moderate chronic; 12 of 14 absences on a Monday or Friday
+327,S031115,ES-A,K,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+328,S077394,ES-A,1,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+329,S131538,ES-C,K,early outreach,moderate chronic,13.3,16,120,recovering,,"absent 16 of 120 days enrolled (13.3%): moderate chronic; improving: 16.7% in the first 30 school days, 5.1% in the last 20; 6 school days absent in a row"
+330,S279602,ES-C,4,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+331,S384011,ES-A,K,early outreach,moderate chronic,13.3,16,120,recovering,,"absent 16 of 120 days enrolled (13.3%): moderate chronic; improving: 36.7% in the first 30 school days, 5.1% in the last 20"
+332,S595495,ES-B,1,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+333,S613962,ES-B,1,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+334,S620663,ES-C,2,early outreach,moderate chronic,13.3,3,22.5,,,absent 3 of 22.5 days enrolled (13.3%): moderate chronic
+335,S750519,ES-B,K,early outreach,moderate chronic,13.3,16,120,,,absent 16 of 120 days enrolled (13.3%): moderate chronic
+336,S847459,MS-A,6,early outreach,moderate chronic,13.3,2,15,,,absent 2 of 15 days enrolled (13.3%): moderate chronic
+337,S014276,HS-A,11,early outreach,moderate chronic,13.2,16,121,recovering,,"absent 16 of 121 days enrolled (13.2%): moderate chronic; improving: 43.3% in the first 30 school days, 5% in the last 20"
+338,S099196,MS-A,7,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+339,S117579,MS-A,8,early outreach,moderate chronic,13.2,16,121,recovering,,"absent 16 of 121 days enrolled (13.2%): moderate chronic; improving: 20% in the first 30 school days, 5% in the last 20"
+340,S174103,HS-A,11,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic; 14 of 16 absences on a Monday or Friday
+341,S260020,MS-A,7,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+342,S265990,HS-A,11,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+343,S413866,HS-A,9,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+344,S461425,HS-A,11,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic; 12 of 17 absences on a Monday or Friday
+345,S466942,MS-A,7,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+346,S734136,MS-A,7,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic; 8 school days absent in a row
+347,S858853,MS-A,8,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+348,S966831,HS-A,9,early outreach,moderate chronic,13.2,16,121,,,absent 16 of 121 days enrolled (13.2%): moderate chronic
+349,S452713,MS-A,7,early outreach,moderate chronic,13.2,5,38,,,absent 5 of 38 days enrolled (13.2%): moderate chronic
+350,S280687,HS-A,10,early outreach,moderate chronic,13.1,11.5,88,,,absent 11.5 of 88 days enrolled (13.1%): moderate chronic; 10 of 12 absences on a Monday or Friday
+351,S266846,ES-C,1,early outreach,moderate chronic,12.9,15.5,120,,,absent 15.5 of 120 days enrolled (12.9%): moderate chronic
+352,S665193,ES-A,2,early outreach,moderate chronic,12.9,15.5,120,,,absent 15.5 of 120 days enrolled (12.9%): moderate chronic; 15 of 16 absences on a Monday or Friday
+353,S911365,ES-C,3,early outreach,moderate chronic,12.9,15.5,120,,,absent 15.5 of 120 days enrolled (12.9%): moderate chronic; 7 school days absent in a row
+354,S928314,ES-B,3,early outreach,moderate chronic,12.9,15.5,120,,,absent 15.5 of 120 days enrolled (12.9%): moderate chronic
+355,S028437,HS-A,12,early outreach,moderate chronic,12.8,15.5,121,recovering,,"absent 15.5 of 121 days enrolled (12.8%): moderate chronic; improving: 13.3% in the first 30 school days, 0% in the last 20"
+356,S075015,MS-A,7,early outreach,moderate chronic,12.8,15.5,121,,,absent 15.5 of 121 days enrolled (12.8%): moderate chronic
+357,S189830,HS-A,10,early outreach,moderate chronic,12.8,15.5,121,,,absent 15.5 of 121 days enrolled (12.8%): moderate chronic
+358,S307860,HS-A,10,early outreach,moderate chronic,12.8,15.5,121,recovering,,"absent 15.5 of 121 days enrolled (12.8%): moderate chronic; improving: 16.7% in the first 30 school days, 5% in the last 20; 14 of 16 absences on a Monday or Friday"
+359,S409858,HS-A,12,early outreach,moderate chronic,12.8,15.5,121,,,absent 15.5 of 121 days enrolled (12.8%): moderate chronic
+360,S632017,HS-A,11,early outreach,moderate chronic,12.8,15.5,121,,,absent 15.5 of 121 days enrolled (12.8%): moderate chronic; 7 school days absent in a row
+361,S804544,HS-A,12,early outreach,moderate chronic,12.8,15.5,121,recovering,,"absent 15.5 of 121 days enrolled (12.8%): moderate chronic; improving: 10% in the first 30 school days, 0% in the last 20"
+362,S913677,HS-A,11,early outreach,moderate chronic,12.8,15.5,121,,,absent 15.5 of 121 days enrolled (12.8%): moderate chronic
+363,S637234,AP-A,12,early outreach,moderate chronic,12.6,15,119,,,absent 15 of 119 days enrolled (12.6%): moderate chronic
+364,S108487,ES-A,3,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 11 of 15 absences on a Monday or Friday
+365,S125658,ES-C,1,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+366,S132601,ES-B,1,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+367,S203315,MS-A,7,early outreach,moderate chronic,12.5,6,48,,,absent 6 of 48 days enrolled (12.5%): moderate chronic
+368,S452562,ES-B,K,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 5 school days absent in a row
+369,S503908,ES-A,5,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 12 of 15 absences on a Monday or Friday
+370,S547499,ES-C,4,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+371,S550710,ES-A,4,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 14 of 15 absences on a Monday or Friday
+372,S579872,AP-A,12,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+373,S605130,ES-B,5,early outreach,moderate chronic,12.5,2.5,20,,,absent 2.5 of 20 days enrolled (12.5%): moderate chronic
+374,S736584,ES-C,4,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 13 of 15 absences on a Monday or Friday
+375,S745569,ES-B,3,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 11 of 15 absences on a Monday or Friday
+376,S799262,ES-C,K,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 13 of 16 absences on a Monday or Friday
+377,S889835,ES-C,4,early outreach,moderate chronic,12.5,15,120,recovering,,"absent 15 of 120 days enrolled (12.5%): moderate chronic; improving: 46.7% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+378,S892109,ES-C,4,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+379,S899680,ES-C,5,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+380,S936665,ES-A,K,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic
+381,S961556,ES-A,3,early outreach,moderate chronic,12.5,15,120,,,absent 15 of 120 days enrolled (12.5%): moderate chronic; 12 of 15 absences on a Monday or Friday
+382,S645999,ES-C,K,early outreach,moderate chronic,12.4,11,88.5,,,absent 11 of 88.5 days enrolled (12.4%): moderate chronic
+383,S019848,MS-A,7,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic; 5 school days absent in a row
+384,S119049,HS-A,11,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic; 15 of 16 absences on a Monday or Friday
+385,S129725,HS-A,11,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+386,S139998,MS-A,8,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+387,S219600,HS-A,9,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+388,S241736,MS-A,7,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+389,S328292,HS-A,12,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+390,S357295,AP-A,12,early outreach,moderate chronic,12.4,15,121,recovering,,"absent 15 of 121 days enrolled (12.4%): moderate chronic; improving: 16.7% in the first 30 school days, 5% in the last 20"
+391,S435397,AP-A,11,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+392,S585559,MS-A,7,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+393,S610271,HS-A,11,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+394,S624632,MS-A,7,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+395,S650785,HS-A,11,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+396,S751908,HS-A,12,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+397,S843629,MS-A,7,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+398,S908045,HS-A,10,early outreach,moderate chronic,12.4,15,121,recovering,suspension review,"absent 15 of 121 days enrolled (12.4%): moderate chronic; improving: 23.3% in the first 30 school days, 0% in the last 20; 9 of 15 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+399,S967526,HS-A,9,early outreach,moderate chronic,12.4,15,121,,,absent 15 of 121 days enrolled (12.4%): moderate chronic
+400,S539100,MS-A,7,early outreach,moderate chronic,12.4,6,48.5,,suspension review,"absent 6 of 48.5 days enrolled (12.4%): moderate chronic; 3 of 6 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+401,S998086,HS-A,12,early outreach,moderate chronic,12.4,6,48.5,,suspension review,"absent 6 of 48.5 days enrolled (12.4%): moderate chronic; 3 of 6 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+402,S980798,ES-A,K,early outreach,moderate chronic,12.3,14.8,120,,,absent 14.8 of 120 days enrolled (12.3%): moderate chronic; 13 of 16 absences on a Monday or Friday
+403,S100569,HS-A,12,early outreach,moderate chronic,12.3,13.5,110,recovering,,"absent 13.5 of 110 days enrolled (12.3%): moderate chronic; improving: 13.3% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+404,S881930,HS-A,11,early outreach,moderate chronic,12.2,11,90,,,absent 11 of 90 days enrolled (12.2%): moderate chronic
+405,S053694,AP-A,11,early outreach,moderate chronic,12.2,14.5,119,,,absent 14.5 of 119 days enrolled (12.2%): moderate chronic
+406,S032976,AP-A,12,early outreach,moderate chronic,12.1,14.5,120,,,absent 14.5 of 120 days enrolled (12.1%): moderate chronic; 13 of 15 absences on a Monday or Friday
+407,S166986,ES-A,K,early outreach,moderate chronic,12.1,14.5,120,,,absent 14.5 of 120 days enrolled (12.1%): moderate chronic
+408,S370170,ES-C,2,early outreach,moderate chronic,12.1,14.5,120,,,absent 14.5 of 120 days enrolled (12.1%): moderate chronic
+409,S242618,MS-A,6,early outreach,moderate chronic,12,3,25,,,absent 3 of 25 days enrolled (12%): moderate chronic
+410,S108914,HS-A,10,early outreach,moderate chronic,12,14.5,121,,,absent 14.5 of 121 days enrolled (12%): moderate chronic
+411,S215846,MS-A,6,early outreach,moderate chronic,12,14.5,121,,,absent 14.5 of 121 days enrolled (12%): moderate chronic; 12 of 15 absences on a Monday or Friday
+412,S302755,HS-A,11,early outreach,moderate chronic,12,14.5,121,,suspension review,"absent 14.5 of 121 days enrolled (12%): moderate chronic; 8 of 14.5 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+413,S556265,MS-A,7,early outreach,moderate chronic,12,14.5,121,recovering,,"absent 14.5 of 121 days enrolled (12%): moderate chronic; improving: 23.3% in the first 30 school days, 5% in the last 20"
+414,S674102,MS-A,8,early outreach,moderate chronic,12,14.5,121,,,absent 14.5 of 121 days enrolled (12%): moderate chronic
+415,S692438,HS-A,12,early outreach,moderate chronic,12,14.5,121,,,absent 14.5 of 121 days enrolled (12%): moderate chronic; 13 of 15 absences on a Monday or Friday
+416,S736065,MS-A,7,early outreach,moderate chronic,12,14.5,121,,,absent 14.5 of 121 days enrolled (12%): moderate chronic
+417,S471429,ES-C,1,early outreach,moderate chronic,11.7,13.3,113,,,absent 13.3 of 113 days enrolled (11.7%): moderate chronic
+418,S215684,ES-C,3,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic; 12 of 14 absences on a Monday or Friday
+419,S337012,ES-B,K,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic; 8 school days absent in a row
+420,S456343,ES-B,3,early outreach,moderate chronic,11.7,14,120,recovering,,"absent 14 of 120 days enrolled (11.7%): moderate chronic; improving: 36.7% in the first 30 school days, 0% in the last 20"
+421,S706551,ES-C,5,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic
+422,S725805,ES-A,2,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic; 7 school days absent in a row
+423,S808384,ES-B,K,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic
+424,S839146,ES-B,2,early outreach,moderate chronic,11.7,14,120,,,absent 14 of 120 days enrolled (11.7%): moderate chronic; 7 school days absent in a row
+425,S971250,MS-A,6,early outreach,moderate chronic,11.7,7,60,recovering,,"absent 7 of 60 days enrolled (11.7%): moderate chronic; improving: 24.1% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+426,S035348,HS-A,12,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+427,S167153,HS-A,11,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+428,S215296,HS-A,12,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+429,S240775,HS-A,10,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+430,S300659,HS-A,9,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+431,S409077,HS-A,12,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+432,S450892,HS-A,9,early outreach,moderate chronic,11.6,14,121,recovering,,"absent 14 of 121 days enrolled (11.6%): moderate chronic; improving: 10% in the first 30 school days, 0% in the last 20; 13 of 14 absences on a Monday or Friday"
+433,S534336,HS-A,11,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+434,S537135,HS-A,11,early outreach,moderate chronic,11.6,14,121,recovering,,"absent 14 of 121 days enrolled (11.6%): moderate chronic; improving: 30% in the first 30 school days, 0% in the last 20"
+435,S576983,HS-A,12,early outreach,moderate chronic,11.6,14,121,recovering,,"absent 14 of 121 days enrolled (11.6%): moderate chronic; improving: 36.7% in the first 30 school days, 0% in the last 20"
+436,S595993,MS-A,8,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+437,S620893,MS-A,7,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic; 10 of 14 absences on a Monday or Friday
+438,S625387,HS-A,10,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic; 11 of 14 absences on a Monday or Friday
+439,S662425,HS-A,11,early outreach,moderate chronic,11.6,14,121,recovering,,"absent 14 of 121 days enrolled (11.6%): moderate chronic; improving: 36.7% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+440,S671339,MS-A,7,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic; 12 of 14 absences on a Monday or Friday
+441,S703241,HS-A,11,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+442,S765099,HS-A,12,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+443,S810159,MS-A,7,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic; 12 of 14 absences on a Monday or Friday
+444,S818029,HS-A,12,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+445,S921952,HS-A,11,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic; 11 of 14 absences on a Monday or Friday
+446,S933608,MS-A,6,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+447,S933662,MS-A,8,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+448,S940811,HS-A,9,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+449,S971980,HS-A,11,early outreach,moderate chronic,11.6,14,121,,,absent 14 of 121 days enrolled (11.6%): moderate chronic
+450,S119242,HS-A,9,early outreach,moderate chronic,11.4,9,79,,,absent 9 of 79 days enrolled (11.4%): moderate chronic
+451,S285241,AP-A,9,early outreach,moderate chronic,11.3,13.5,119,,,absent 13.5 of 119 days enrolled (11.3%): moderate chronic; 11 of 14 absences on a Monday or Friday
+452,S664933,ES-C,K,early outreach,moderate chronic,11.3,13.5,120,recovering,,"absent 13.5 of 120 days enrolled (11.3%): moderate chronic; improving: 33.3% in the first 30 school days, 5.1% in the last 20"
+453,S824531,ES-C,4,early outreach,moderate chronic,11.3,13.5,120,,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic
+454,S944622,ES-C,1,early outreach,moderate chronic,11.3,13.5,120,,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic
+455,S978932,ES-C,4,early outreach,moderate chronic,11.3,13.5,120,,,absent 13.5 of 120 days enrolled (11.3%): moderate chronic; 12 of 14 absences on a Monday or Friday
+456,S033006,MS-A,6,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic; 12 of 15 absences on a Monday or Friday
+457,S450023,HS-A,9,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+458,S661328,HS-A,9,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+459,S687872,HS-A,11,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+460,S774051,MS-A,6,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+461,S795443,MS-A,7,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+462,S900976,MS-A,6,early outreach,moderate chronic,11.2,13.5,121,,,absent 13.5 of 121 days enrolled (11.2%): moderate chronic
+463,S984077,MS-A,7,early outreach,moderate chronic,11.2,13.5,121,recovering,,"absent 13.5 of 121 days enrolled (11.2%): moderate chronic; improving: 18.3% in the first 30 school days, 5% in the last 20"
+464,S575875,HS-A,12,early outreach,moderate chronic,11.1,2,18,,,absent 2 of 18 days enrolled (11.1%): moderate chronic
+465,S626493,ES-C,1,early outreach,moderate chronic,11.1,3,27,,,absent 3 of 27 days enrolled (11.1%): moderate chronic
+466,S966240,ES-A,3,early outreach,moderate chronic,11,4,36.5,,,absent 4 of 36.5 days enrolled (11%): moderate chronic
+467,S047000,HS-A,9,early outreach,moderate chronic,11,13.3,121,recovering,,"absent 13.3 of 121 days enrolled (11%): moderate chronic; improving: 33.3% in the first 30 school days, 5% in the last 20"
+468,S717844,AP-A,11,early outreach,moderate chronic,10.9,13,119,,,absent 13 of 119 days enrolled (10.9%): moderate chronic; 10 of 13 absences on a Monday or Friday
+469,S031419,ES-A,3,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic
+470,S084240,ES-C,2,early outreach,moderate chronic,10.8,13,120,recovering,,"absent 13 of 120 days enrolled (10.8%): moderate chronic; improving: 30% in the first 30 school days, 5.1% in the last 20"
+471,S138901,ES-B,1,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic; 7 school days absent in a row
+472,S236498,ES-C,1,early outreach,moderate chronic,10.8,13,120,recovering,,"absent 13 of 120 days enrolled (10.8%): moderate chronic; improving: 23.3% in the first 30 school days, 5.1% in the last 20; 5 school days absent in a row"
+473,S516969,AP-A,10,early outreach,moderate chronic,10.8,13,120,recovering,,"absent 13 of 120 days enrolled (10.8%): moderate chronic; improving: 16.7% in the first 30 school days, 5% in the last 20; 10 of 14 absences on a Monday or Friday"
+474,S641515,ES-A,2,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic; 12 of 14 absences on a Monday or Friday
+475,S647001,ES-C,2,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic
+476,S715672,ES-C,3,early outreach,moderate chronic,10.8,13,120,recovering,,"absent 13 of 120 days enrolled (10.8%): moderate chronic; improving: 16.7% in the first 30 school days, 0% in the last 20; 13 of 13 absences on a Monday or Friday"
+477,S765619,ES-A,4,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic; 12 of 13 absences on a Monday or Friday
+478,S907052,ES-B,K,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic; 13 of 13 absences on a Monday or Friday
+479,S963374,ES-C,2,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic
+480,S968110,ES-A,5,early outreach,moderate chronic,10.8,13,120,,,absent 13 of 120 days enrolled (10.8%): moderate chronic
+481,S054738,ES-C,2,early outreach,moderate chronic,10.8,6,55.5,recovering,,"absent 6 of 55.5 days enrolled (10.8%): moderate chronic; improving: 13.8% in the first 30 school days, 0% in the last 20"
+482,S471821,ES-A,K,early outreach,moderate chronic,10.8,2,18.5,,,absent 2 of 18.5 days enrolled (10.8%): moderate chronic
+483,S017921,AP-A,11,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+484,S065565,MS-A,7,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+485,S069762,MS-A,6,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+486,S202869,HS-A,11,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+487,S214702,HS-A,10,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+488,S286829,HS-A,12,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+489,S289802,AP-A,10,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+490,S429381,HS-A,11,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+491,S477621,MS-A,8,early outreach,moderate chronic,10.7,13,121,recovering,,"absent 13 of 121 days enrolled (10.7%): moderate chronic; improving: 20% in the first 30 school days, 5% in the last 20; 11 of 13 absences on a Monday or Friday"
+492,S572520,HS-A,10,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+493,S652966,HS-A,12,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+494,S871162,MS-A,7,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+495,S878811,HS-A,9,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+496,S884327,HS-A,12,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic; 13 of 13 absences on a Monday or Friday
+497,S908425,HS-A,12,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+498,S973922,HS-A,9,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+499,S978313,HS-A,11,early outreach,moderate chronic,10.7,13,121,,,absent 13 of 121 days enrolled (10.7%): moderate chronic
+500,S438955,ES-A,2,early outreach,moderate chronic,10.6,11.5,108,,,absent 11.5 of 108 days enrolled (10.6%): moderate chronic
+501,S608271,ES-C,1,early outreach,moderate chronic,10.6,12.5,118,,,absent 12.5 of 118 days enrolled (10.6%): moderate chronic; 11 of 13 absences on a Monday or Friday
+502,S291687,HS-A,11,early outreach,moderate chronic,10.5,4,38,,,absent 4 of 38 days enrolled (10.5%): moderate chronic
+503,S661323,MS-A,7,early outreach,moderate chronic,10.5,4,38,,,absent 4 of 38 days enrolled (10.5%): moderate chronic
+504,S089878,ES-C,1,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 11 of 13 absences on a Monday or Friday
+505,S138845,AP-A,11,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 6 school days absent in a row
+506,S164584,ES-A,5,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 7 school days absent in a row
+507,S258038,ES-B,4,early outreach,moderate chronic,10.4,12.5,120,recovering,,"absent 12.5 of 120 days enrolled (10.4%): moderate chronic; improving: 13.3% in the first 30 school days, 0% in the last 20; 12 of 13 absences on a Monday or Friday"
+508,S354030,ES-C,1,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic
+509,S418936,ES-B,2,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic
+510,S460532,ES-A,4,early outreach,moderate chronic,10.4,12.5,120,recovering,,"absent 12.5 of 120 days enrolled (10.4%): moderate chronic; improving: 16.7% in the first 30 school days, 0% in the last 20; 13 of 13 absences on a Monday or Friday"
+511,S568655,ES-B,3,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic
+512,S625821,ES-A,5,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 13 of 13 absences on a Monday or Friday
+513,S668656,ES-C,5,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic
+514,S756398,ES-A,3,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 10 of 13 absences on a Monday or Friday
+515,S861213,ES-B,2,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 8 school days absent in a row
+516,S901573,ES-C,4,early outreach,moderate chronic,10.4,12.5,120,,,absent 12.5 of 120 days enrolled (10.4%): moderate chronic; 12 of 13 absences on a Monday or Friday
+517,S097824,MS-A,6,early outreach,moderate chronic,10.3,12.5,121,recovering,,"absent 12.5 of 121 days enrolled (10.3%): moderate chronic; improving: 16.7% in the first 30 school days, 0% in the last 20; 10 of 13 absences on a Monday or Friday"
+518,S206391,MS-A,6,early outreach,moderate chronic,10.3,12.5,121,,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic
+519,S207919,HS-A,9,early outreach,moderate chronic,10.3,12.5,121,,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic
+520,S229612,HS-A,9,early outreach,moderate chronic,10.3,12.5,121,,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic
+521,S452075,HS-A,10,early outreach,moderate chronic,10.3,12.5,121,recovering,,"absent 12.5 of 121 days enrolled (10.3%): moderate chronic; improving: 16.7% in the first 30 school days, 0% in the last 20; 8 school days absent in a row"
+522,S538609,HS-A,11,early outreach,moderate chronic,10.3,12.5,121,,,absent 12.5 of 121 days enrolled (10.3%): moderate chronic; 5 school days absent in a row
+523,S948120,HS-A,10,early outreach,moderate chronic,10.3,12.5,121,recovering,,"absent 12.5 of 121 days enrolled (10.3%): moderate chronic; improving: 16.7% in the first 30 school days, 5% in the last 20; 11 of 13 absences on a Monday or Friday"
+524,S358827,MS-A,6,early outreach,moderate chronic,10.3,4,39,,,absent 4 of 39 days enrolled (10.3%): moderate chronic
+525,S504249,MS-A,7,early outreach,moderate chronic,10.3,8,78,,,absent 8 of 78 days enrolled (10.3%): moderate chronic
+526,S326687,ES-C,2,early outreach,moderate chronic,10.2,12.3,120,,,absent 12.3 of 120 days enrolled (10.2%): moderate chronic
+527,S328883,AP-A,11,early outreach,moderate chronic,10.1,12,119,,suspension review,"absent 12 of 119 days enrolled (10.1%): moderate chronic; 7 of 12 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+528,S803528,ES-A,5,early outreach,moderate chronic,10.1,12,119,,,absent 12 of 119 days enrolled (10.1%): moderate chronic
+529,S981253,ES-C,1,early outreach,moderate chronic,10.1,6.5,64.5,,,absent 6.5 of 64.5 days enrolled (10.1%): moderate chronic; 6 of 7 absences on a Monday or Friday
+530,S068638,ES-A,2,early outreach,moderate chronic,10,12,120,recovering,,"absent 12 of 120 days enrolled (10%): moderate chronic; improving: 30% in the first 30 school days, 0% in the last 20"
+531,S085879,ES-B,K,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+532,S115687,ES-B,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+533,S119047,ES-A,2,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+534,S137841,ES-C,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+535,S181454,ES-A,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic; 12 of 12 absences on a Monday or Friday
+536,S365441,ES-B,4,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+537,S393107,ES-C,2,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic; 8 school days absent in a row
+538,S423527,ES-A,K,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+539,S434171,ES-C,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+540,S436985,ES-B,1,early outreach,moderate chronic,10,12,120,recovering,,"absent 12 of 120 days enrolled (10%): moderate chronic; improving: 16.7% in the first 30 school days, 5.1% in the last 20; 10 of 13 absences on a Monday or Friday"
+541,S546642,ES-B,3,early outreach,moderate chronic,10,12,120,recovering,,"absent 12 of 120 days enrolled (10%): moderate chronic; improving: 33.3% in the first 30 school days, 0% in the last 20"
+542,S566141,ES-A,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+543,S575479,HS-A,12,early outreach,moderate chronic,10,8,80,,,absent 8 of 80 days enrolled (10%): moderate chronic
+544,S593562,ES-A,4,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+545,S609338,ES-A,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic; 8 school days absent in a row
+546,S723869,ES-B,2,early outreach,moderate chronic,10,1,10,,,absent 1 of 10 days enrolled (10%): moderate chronic
+547,S742260,HS-A,11,early outreach,moderate chronic,10,2,20,,,absent 2 of 20 days enrolled (10%): moderate chronic
+548,S772435,ES-C,K,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+549,S862452,ES-C,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+550,S914546,ES-A,5,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic; 11 of 12 absences on a Monday or Friday
+551,S930061,ES-C,1,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+552,S941698,ES-C,1,early outreach,moderate chronic,10,12,120,,,absent 12 of 120 days enrolled (10%): moderate chronic
+553,S015386,AP-A,9,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 25% in the last 20 school days vs 6.9% before; projected 14.8% by the last day of the calendar at the recent pace
+554,S051668,MS-A,7,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace; 10 of 12 absences on a Monday or Friday
+555,S106548,HS-A,11,early outreach,at risk,9.9,12,121,projected to cross,suspension review,"absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace; 7 of 12 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+556,S118748,AP-A,10,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 20% in the last 20 school days vs 7.9% before; projected 13.2% by the last day of the calendar at the recent pace
+557,S121894,HS-A,9,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace
+558,S461671,HS-A,12,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace
+559,S606086,HS-A,9,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 25% in the last 20 school days vs 6.9% before; projected 14.8% by the last day of the calendar at the recent pace
+560,S681604,HS-A,12,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 20% in the last 20 school days vs 7.9% before; projected 13.2% by the last day of the calendar at the recent pace
+561,S730691,HS-A,11,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace
+562,S798703,HS-A,12,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 20% in the last 20 school days vs 7.9% before; projected 13.2% by the last day of the calendar at the recent pace
+563,S860750,MS-A,7,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace
+564,S925916,MS-A,8,early outreach,at risk,9.9,12,121,rising,,absent 12 of 121 days enrolled (9.9%): at risk; rising: 25% in the last 20 school days vs 6.9% before; projected 14.8% by the last day of the calendar at the recent pace
+565,S977727,HS-A,10,early outreach,at risk,9.9,12,121,projected to cross,,absent 12 of 121 days enrolled (9.9%): at risk; projected 11.6% by the last day of the calendar at the recent pace
+566,S688548,ES-B,K,early outreach,at risk,9.9,3.5,35.5,projected to cross,,absent 3.5 of 35.5 days enrolled (9.9%): at risk; projected 11.7% by the last day of the calendar at the recent pace
+567,S127138,ES-A,1,early outreach,at risk,9.6,11.5,120,rising,,absent 11.5 of 120 days enrolled (9.6%): at risk; rising: 35.9% in the last 20 school days vs 4.5% before; projected 18.2% by the last day of the calendar at the recent pace; 7 school days absent in a row
+568,S174778,ES-C,1,early outreach,at risk,9.6,11.5,120,projected to cross,,absent 11.5 of 120 days enrolled (9.6%): at risk; projected 11.5% by the last day of the calendar at the recent pace
+569,S402075,ES-A,2,early outreach,at risk,9.6,11.5,120,rising,,absent 11.5 of 120 days enrolled (9.6%): at risk; rising: 20.5% in the last 20 school days vs 7.5% before; projected 13.2% by the last day of the calendar at the recent pace
+570,S488871,ES-A,3,early outreach,at risk,9.6,11.5,120,projected to cross,,absent 11.5 of 120 days enrolled (9.6%): at risk; projected 11.5% by the last day of the calendar at the recent pace
+571,S874981,ES-B,2,early outreach,at risk,9.6,11.5,120,projected to cross,,absent 11.5 of 120 days enrolled (9.6%): at risk; projected 11.5% by the last day of the calendar at the recent pace
+572,S025786,MS-A,8,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 11.3% by the last day of the calendar at the recent pace; 7 school days absent in a row
+573,S105340,HS-A,11,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+574,S123340,MS-A,6,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 11.3% by the last day of the calendar at the recent pace; 10 of 12 absences on a Monday or Friday
+575,S162304,MS-A,8,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 11.3% by the last day of the calendar at the recent pace
+576,S292957,HS-A,10,early outreach,at risk,9.5,11.5,121,rising,,absent 11.5 of 121 days enrolled (9.5%): at risk; rising: 20% in the last 20 school days vs 7.4% before; projected 12.9% by the last day of the calendar at the recent pace; 9 of 12 absences on a Monday or Friday
+577,S533327,HS-A,10,early outreach,at risk,9.5,11.5,121,rising,,absent 11.5 of 121 days enrolled (9.5%): at risk; rising: 25% in the last 20 school days vs 6.4% before; projected 14.6% by the last day of the calendar at the recent pace
+578,S586332,HS-A,11,early outreach,at risk,9.5,11.5,121,rising,,absent 11.5 of 121 days enrolled (9.5%): at risk; rising: 25% in the last 20 school days vs 6.4% before; projected 14.6% by the last day of the calendar at the recent pace
+579,S652165,HS-A,11,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 11.3% by the last day of the calendar at the recent pace
+580,S833141,HS-A,12,early outreach,at risk,9.5,11.5,121,projected to cross,,absent 11.5 of 121 days enrolled (9.5%): at risk; projected 11.3% by the last day of the calendar at the recent pace
+581,S844920,HS-A,11,early outreach,at risk,9.5,11.5,121,rising,,absent 11.5 of 121 days enrolled (9.5%): at risk; rising: 25% in the last 20 school days vs 6.4% before; projected 14.6% by the last day of the calendar at the recent pace
+582,S316925,ES-A,2,early outreach,at risk,9.5,6.5,68.5,projected to cross,,absent 6.5 of 68.5 days enrolled (9.5%): at risk; projected 11% by the last day of the calendar at the recent pace
+583,S011055,ES-B,5,early outreach,at risk,9.2,11,120,rising,,absent 11 of 120 days enrolled (9.2%): at risk; rising: 20.5% in the last 20 school days vs 7% before; projected 12.9% by the last day of the calendar at the recent pace
+584,S102048,ES-C,5,early outreach,at risk,9.2,11,120,projected to cross,,absent 11 of 120 days enrolled (9.2%): at risk; projected 11.2% by the last day of the calendar at the recent pace
+585,S405008,ES-C,5,early outreach,at risk,9.2,11,120,projected to cross,,absent 11 of 120 days enrolled (9.2%): at risk; projected 11.2% by the last day of the calendar at the recent pace
+586,S029507,HS-A,12,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+587,S219006,HS-A,11,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+588,S283970,HS-A,9,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+589,S286410,HS-A,11,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 20% in the last 20 school days vs 6.9% before; projected 12.6% by the last day of the calendar at the recent pace
+590,S413431,HS-A,9,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace; 6 school days absent in a row
+591,S448483,HS-A,10,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 20% in the last 20 school days vs 6.9% before; projected 12.6% by the last day of the calendar at the recent pace
+592,S485585,HS-A,10,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+593,S535238,HS-A,11,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 20% in the last 20 school days vs 6.9% before; projected 12.6% by the last day of the calendar at the recent pace; 10 of 11 absences on a Monday or Friday
+594,S561840,HS-A,9,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 20% in the last 20 school days vs 6.9% before; projected 12.6% by the last day of the calendar at the recent pace
+595,S601740,HS-A,9,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+596,S605894,MS-A,7,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 30% in the last 20 school days vs 5% before; projected 15.9% by the last day of the calendar at the recent pace
+597,S694191,MS-A,8,early outreach,at risk,9.1,11,121,rising,,absent 11 of 121 days enrolled (9.1%): at risk; rising: 30% in the last 20 school days vs 5% before; projected 15.9% by the last day of the calendar at the recent pace
+598,S891186,HS-A,10,early outreach,at risk,9.1,11,121,projected to cross,,absent 11 of 121 days enrolled (9.1%): at risk; projected 11% by the last day of the calendar at the recent pace
+599,S497332,ES-B,2,early outreach,at risk,9,10.8,120,projected to cross,,absent 10.8 of 120 days enrolled (9%): at risk; projected 11.5% by the last day of the calendar at the recent pace
+600,S993625,MS-A,7,early outreach,at risk,8.9,9.5,107,rising,,absent 9.5 of 107 days enrolled (8.9%): at risk; rising: 20% in the last 20 school days vs 6.3% before; projected 12.8% by the last day of the calendar at the recent pace
+601,S402196,AP-A,12,early outreach,at risk,8.8,10.5,119,projected to cross,,absent 10.5 of 119 days enrolled (8.8%): at risk; projected 10.9% by the last day of the calendar at the recent pace
+602,S079861,ES-A,5,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.9% by the last day of the calendar at the recent pace
+603,S113817,ES-B,2,early outreach,at risk,8.8,10.5,120,rising,,absent 10.5 of 120 days enrolled (8.8%): at risk; rising: 23.1% in the last 20 school days vs 6% before; projected 13.4% by the last day of the calendar at the recent pace; 8 of 11 absences on a Monday or Friday
+604,S116420,ES-A,1,early outreach,at risk,8.8,10.5,120,rising,,absent 10.5 of 120 days enrolled (8.8%): at risk; rising: 33.3% in the last 20 school days vs 4% before; projected 16.8% by the last day of the calendar at the recent pace; 6 school days absent in a row
+605,S312155,ES-B,4,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.1% by the last day of the calendar at the recent pace
+606,S550458,ES-C,4,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.9% by the last day of the calendar at the recent pace
+607,S684691,ES-B,K,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.9% by the last day of the calendar at the recent pace
+608,S951091,ES-C,3,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.1% by the last day of the calendar at the recent pace
+609,S960323,ES-B,1,early outreach,at risk,8.8,10.5,120,projected to cross,,absent 10.5 of 120 days enrolled (8.8%): at risk; projected 10.9% by the last day of the calendar at the recent pace; 11 of 11 absences on a Monday or Friday
+610,S210261,AP-A,10,early outreach,at risk,8.7,10.5,121,projected to cross,,absent 10.5 of 121 days enrolled (8.7%): at risk; projected 10.7% by the last day of the calendar at the recent pace
+611,S407927,HS-A,9,early outreach,at risk,8.7,10.5,121,rising,,absent 10.5 of 121 days enrolled (8.7%): at risk; rising: 30% in the last 20 school days vs 4.5% before; projected 15.6% by the last day of the calendar at the recent pace
+612,S522132,MS-A,6,early outreach,at risk,8.7,10.5,121,projected to cross,,absent 10.5 of 121 days enrolled (8.7%): at risk; projected 10.7% by the last day of the calendar at the recent pace
+613,S695011,HS-A,10,early outreach,at risk,8.7,10.5,121,rising,,absent 10.5 of 121 days enrolled (8.7%): at risk; rising: 20% in the last 20 school days vs 6.4% before; projected 12.4% by the last day of the calendar at the recent pace
+614,S836011,HS-A,11,early outreach,at risk,8.7,10.5,121,rising,,absent 10.5 of 121 days enrolled (8.7%): at risk; rising: 22.5% in the last 20 school days vs 5.9% before; projected 13.2% by the last day of the calendar at the recent pace
+615,S958785,HS-A,9,early outreach,at risk,8.7,10.5,121,rising,,absent 10.5 of 121 days enrolled (8.7%): at risk; rising: 20% in the last 20 school days vs 6.4% before; projected 12.4% by the last day of the calendar at the recent pace
+616,S080777,ES-A,2,early outreach,at risk,8.3,10,120,projected to cross,,absent 10 of 120 days enrolled (8.3%): at risk; projected 10.6% by the last day of the calendar at the recent pace; 9 of 10 absences on a Monday or Friday
+617,S232230,ES-C,2,early outreach,at risk,8.3,10,120,projected to cross,,absent 10 of 120 days enrolled (8.3%): at risk; projected 10.6% by the last day of the calendar at the recent pace
+618,S682161,ES-C,K,early outreach,at risk,8.3,10,120,rising,,absent 10 of 120 days enrolled (8.3%): at risk; rising: 20.5% in the last 20 school days vs 6% before; projected 12.3% by the last day of the calendar at the recent pace
+619,S763760,ES-C,2,early outreach,at risk,8.3,10,120,rising,,absent 10 of 120 days enrolled (8.3%): at risk; rising: 35.9% in the last 20 school days vs 3% before; projected 17.4% by the last day of the calendar at the recent pace; 7 school days absent in a row
+620,S280578,MS-A,7,early outreach,at risk,8.3,10,121,projected to cross,,absent 10 of 121 days enrolled (8.3%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+621,S310466,MS-A,8,early outreach,at risk,8.3,10,121,rising,,absent 10 of 121 days enrolled (8.3%): at risk; rising: 20% in the last 20 school days vs 5.9% before; projected 12.1% by the last day of the calendar at the recent pace
+622,S316663,HS-A,10,early outreach,at risk,8.3,10,121,rising,,absent 10 of 121 days enrolled (8.3%): at risk; rising: 30% in the last 20 school days vs 4% before; projected 15.3% by the last day of the calendar at the recent pace
+623,S476298,HS-A,10,early outreach,at risk,8.3,10,121,rising,,absent 10 of 121 days enrolled (8.3%): at risk; rising: 25% in the last 20 school days vs 5% before; projected 13.7% by the last day of the calendar at the recent pace
+624,S513277,HS-A,10,early outreach,at risk,8.3,10,121,projected to cross,,absent 10 of 121 days enrolled (8.3%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+625,S569785,HS-A,11,early outreach,at risk,8.3,10,121,rising,,absent 10 of 121 days enrolled (8.3%): at risk; rising: 20% in the last 20 school days vs 5.9% before; projected 12.1% by the last day of the calendar at the recent pace
+626,S676998,MS-A,6,early outreach,at risk,8.3,10,121,projected to cross,,absent 10 of 121 days enrolled (8.3%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+627,S909870,HS-A,12,early outreach,at risk,8.3,10,121,rising,,absent 10 of 121 days enrolled (8.3%): at risk; rising: 30% in the last 20 school days vs 4% before; projected 15.3% by the last day of the calendar at the recent pace
+628,S935684,HS-A,12,early outreach,at risk,8.3,10,121,projected to cross,,absent 10 of 121 days enrolled (8.3%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+629,S073776,ES-C,2,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace; 7 of 10 absences on a Monday or Friday
+630,S124988,ES-C,4,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace; 9 of 10 absences on a Monday or Friday
+631,S167031,ES-B,2,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace
+632,S307169,ES-A,K,early outreach,at risk,7.9,9.5,120,rising,,absent 9.5 of 120 days enrolled (7.9%): at risk; rising: 17.9% in the last 20 school days vs 6% before; projected 11.2% by the last day of the calendar at the recent pace
+633,S489764,ES-B,3,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace
+634,S545850,ES-B,4,early outreach,at risk,7.9,9.5,120,rising,,absent 9.5 of 120 days enrolled (7.9%): at risk; rising: 25.6% in the last 20 school days vs 4.5% before; projected 13.7% by the last day of the calendar at the recent pace
+635,S606480,ES-B,K,early outreach,at risk,7.9,9.5,120,rising,,absent 9.5 of 120 days enrolled (7.9%): at risk; rising: 23.1% in the last 20 school days vs 5% before; projected 12.9% by the last day of the calendar at the recent pace; 7 of 10 absences on a Monday or Friday
+636,S661053,ES-B,2,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace
+637,S983985,ES-B,4,early outreach,at risk,7.9,9.5,120,projected to cross,,absent 9.5 of 120 days enrolled (7.9%): at risk; projected 10.4% by the last day of the calendar at the recent pace
+638,S052536,HS-A,10,early outreach,at risk,7.9,9.5,121,projected to cross,,absent 9.5 of 121 days enrolled (7.9%): at risk; projected 10.2% by the last day of the calendar at the recent pace
+639,S483193,HS-A,9,early outreach,at risk,7.9,9.5,121,projected to cross,,absent 9.5 of 121 days enrolled (7.9%): at risk; projected 10.2% by the last day of the calendar at the recent pace
+640,S495907,MS-A,8,early outreach,at risk,7.9,9.5,121,projected to cross,,absent 9.5 of 121 days enrolled (7.9%): at risk; projected 10.2% by the last day of the calendar at the recent pace
+641,S924654,HS-A,10,early outreach,at risk,7.9,9.5,121,projected to cross,,absent 9.5 of 121 days enrolled (7.9%): at risk; projected 10.2% by the last day of the calendar at the recent pace
+642,S941486,MS-A,8,early outreach,at risk,7.9,9.5,121,rising,,absent 9.5 of 121 days enrolled (7.9%): at risk; rising: 25% in the last 20 school days vs 4.5% before; projected 13.4% by the last day of the calendar at the recent pace
+643,S957977,MS-A,6,early outreach,at risk,7.9,9.5,121,rising,suspension review,"absent 9.5 of 121 days enrolled (7.9%): at risk; rising: 20% in the last 20 school days vs 5.4% before; projected 11.8% by the last day of the calendar at the recent pace; 5 of 9.5 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+644,S498792,ES-A,1,early outreach,at risk,7.7,6.5,84.5,rising,,absent 6.5 of 84.5 days enrolled (7.7%): at risk; rising: 15.8% in the last 20 school days vs 5.3% before
+645,S248887,HS-A,12,early outreach,at risk,7.6,5.5,72,rising,,absent 5.5 of 72 days enrolled (7.6%): at risk; rising: 15% in the last 20 school days vs 4.8% before; projected 10.9% by the last day of the calendar at the recent pace
+646,S725729,MS-A,6,early outreach,at risk,7.6,7,92,projected to cross,,absent 7 of 92 days enrolled (7.6%): at risk; projected 10.5% by the last day of the calendar at the recent pace
+647,S199595,ES-A,3,early outreach,at risk,7.5,9,120,projected to cross,,absent 9 of 120 days enrolled (7.5%): at risk; projected 10.1% by the last day of the calendar at the recent pace
+648,S475776,ES-C,5,early outreach,at risk,7.5,9,120,rising,,absent 9 of 120 days enrolled (7.5%): at risk; rising: 17.9% in the last 20 school days vs 5.5% before; projected 10.9% by the last day of the calendar at the recent pace; 5 school days absent in a row
+649,S526781,ES-B,5,early outreach,at risk,7.5,9,120,projected to cross,,absent 9 of 120 days enrolled (7.5%): at risk; projected 10.1% by the last day of the calendar at the recent pace
+650,S659946,ES-B,2,early outreach,at risk,7.5,9,120,projected to cross,,absent 9 of 120 days enrolled (7.5%): at risk; projected 10.1% by the last day of the calendar at the recent pace
+651,S110020,HS-A,12,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 20% in the last 20 school days vs 5% before; projected 11.5% by the last day of the calendar at the recent pace
+652,S147789,HS-A,12,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 40% in the last 20 school days vs 1% before; projected 18.1% by the last day of the calendar at the recent pace; 8 school days absent in a row
+653,S236198,MS-A,6,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 20% in the last 20 school days vs 5% before; projected 11.5% by the last day of the calendar at the recent pace
+654,S513901,HS-A,9,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 30% in the last 20 school days vs 3% before; projected 14.8% by the last day of the calendar at the recent pace
+655,S861230,HS-A,9,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 25% in the last 20 school days vs 4% before; projected 13.2% by the last day of the calendar at the recent pace
+656,S925747,MS-A,8,early outreach,at risk,7.4,9,121,rising,,absent 9 of 121 days enrolled (7.4%): at risk; rising: 20% in the last 20 school days vs 5% before; projected 11.5% by the last day of the calendar at the recent pace
+657,S728574,AP-A,12,early outreach,at risk,7.1,8.5,120,rising,,absent 8.5 of 120 days enrolled (7.1%): at risk; rising: 20% in the last 20 school days vs 4.5% before; projected 11.3% by the last day of the calendar at the recent pace
+658,S240417,ES-C,2,early outreach,at risk,6.9,8.3,120,rising,,absent 8.3 of 120 days enrolled (6.9%): at risk; rising: 15.4% in the last 20 school days vs 5.2% before
+659,S334613,ES-B,2,early outreach,at risk,6.7,8,120,rising,,absent 8 of 120 days enrolled (6.7%): at risk; rising: 15.4% in the last 20 school days vs 5% before
+660,S357577,ES-B,4,early outreach,at risk,6.7,8,120,rising,,absent 8 of 120 days enrolled (6.7%): at risk; rising: 17.9% in the last 20 school days vs 4.5% before; projected 10.4% by the last day of the calendar at the recent pace
+661,S790914,ES-B,2,early outreach,at risk,6.7,8,120,rising,,absent 8 of 120 days enrolled (6.7%): at risk; rising: 20.5% in the last 20 school days vs 4% before; projected 11.2% by the last day of the calendar at the recent pace; 7 of 8 absences on a Monday or Friday
+662,S832328,ES-A,4,early outreach,at risk,6.7,8,120,rising,,absent 8 of 120 days enrolled (6.7%): at risk; rising: 15.4% in the last 20 school days vs 5% before
+663,S927752,ES-A,4,early outreach,at risk,6.7,8,120,rising,,absent 8 of 120 days enrolled (6.7%): at risk; rising: 20.5% in the last 20 school days vs 4% before; projected 11.2% by the last day of the calendar at the recent pace
+664,S229573,MS-A,7,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 15% in the last 20 school days vs 5% before
+665,S340954,HS-A,11,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 20% in the last 20 school days vs 4% before; projected 11% by the last day of the calendar at the recent pace
+666,S405621,MS-A,6,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 20% in the last 20 school days vs 4% before; projected 11% by the last day of the calendar at the recent pace
+667,S562465,HS-A,9,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 15% in the last 20 school days vs 5% before
+668,S589696,MS-A,8,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 20% in the last 20 school days vs 4% before; projected 11% by the last day of the calendar at the recent pace
+669,S594726,HS-A,11,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 15% in the last 20 school days vs 5% before
+670,S675117,MS-A,6,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 15% in the last 20 school days vs 5% before; 8 of 8 absences on a Monday or Friday
+671,S834564,HS-A,11,early outreach,at risk,6.6,8,121,rising,,absent 8 of 121 days enrolled (6.6%): at risk; rising: 15% in the last 20 school days vs 5% before
+672,S382984,ES-A,4,early outreach,at risk,6.3,7.5,120,rising,,absent 7.5 of 120 days enrolled (6.3%): at risk; rising: 15.4% in the last 20 school days vs 4.5% before
+673,S907455,ES-B,2,early outreach,at risk,6.3,7.5,120,rising,,absent 7.5 of 120 days enrolled (6.3%): at risk; rising: 17.9% in the last 20 school days vs 4% before; projected 10.1% by the last day of the calendar at the recent pace
+674,S296381,HS-A,10,early outreach,at risk,6.2,7.5,121,rising,,absent 7.5 of 121 days enrolled (6.2%): at risk; rising: 17.5% in the last 20 school days vs 4% before
+675,S992691,ES-C,1,early outreach,at risk,6,7.3,120,rising,,absent 7.3 of 120 days enrolled (6%): at risk; rising: 17.9% in the last 20 school days vs 3.7% before
+676,S807657,ES-C,K,early outreach,at risk,6,4,66.5,rising,,absent 4 of 66.5 days enrolled (6%): at risk; rising: 15% in the last 20 school days vs 2.2% before
+677,S234311,ES-C,4,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 17.9% in the last 20 school days vs 3.5% before
+678,S345834,ES-B,K,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 20.5% in the last 20 school days vs 3% before; projected 10.6% by the last day of the calendar at the recent pace
+679,S649121,ES-A,4,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 15.4% in the last 20 school days vs 4% before
+680,S988722,ES-C,4,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 20.5% in the last 20 school days vs 3% before; projected 10.6% by the last day of the calendar at the recent pace
+681,S990497,ES-B,5,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 15.4% in the last 20 school days vs 4% before
+682,S990511,ES-B,1,early outreach,at risk,5.8,7,120,rising,,absent 7 of 120 days enrolled (5.8%): at risk; rising: 25.6% in the last 20 school days vs 2% before; projected 12.3% by the last day of the calendar at the recent pace
+683,S259465,HS-A,12,early outreach,at risk,5.8,7,121,rising,,absent 7 of 121 days enrolled (5.8%): at risk; rising: 15% in the last 20 school days vs 4% before
+684,S368606,HS-A,11,early outreach,at risk,5.8,7,121,rising,,absent 7 of 121 days enrolled (5.8%): at risk; rising: 15% in the last 20 school days vs 4% before; 5 of 7 absences on a Monday or Friday
+685,S420145,HS-A,12,early outreach,at risk,5.8,7,121,rising,,absent 7 of 121 days enrolled (5.8%): at risk; rising: 15% in the last 20 school days vs 4% before; 5 of 7 absences on a Monday or Friday
+686,S517476,HS-A,11,early outreach,at risk,5.8,7,121,rising,,absent 7 of 121 days enrolled (5.8%): at risk; rising: 15% in the last 20 school days vs 4% before
+687,S905723,HS-A,12,early outreach,at risk,5.8,7,121,rising,,absent 7 of 121 days enrolled (5.8%): at risk; rising: 15% in the last 20 school days vs 4% before
+688,S842706,ES-A,1,early outreach,at risk,5.5,6,109,rising,,absent 6 of 109 days enrolled (5.5%): at risk; rising: 15.4% in the last 20 school days vs 3.4% before; 5 of 6 absences on a Monday or Friday
+689,S389220,ES-C,1,early outreach,at risk,5.4,6.5,120,rising,,absent 6.5 of 120 days enrolled (5.4%): at risk; rising: 15.4% in the last 20 school days vs 3.5% before
+690,S996890,ES-A,5,early outreach,at risk,5.4,6.5,120,rising,,absent 6.5 of 120 days enrolled (5.4%): at risk; rising: 23.1% in the last 20 school days vs 2% before; projected 11.2% by the last day of the calendar at the recent pace
+691,S504750,HS-A,10,early outreach,at risk,5.3,6,113,rising,,absent 6 of 113 days enrolled (5.3%): at risk; rising: 15% in the last 20 school days vs 3.2% before
+692,S123488,ES-C,1,early outreach,at risk,5.2,6.3,120,rising,,absent 6.3 of 120 days enrolled (5.2%): at risk; rising: 17.9% in the last 20 school days vs 2.7% before
+693,S178878,ES-A,2,early outreach,at risk,5.2,6.3,120,rising,,absent 6.3 of 120 days enrolled (5.2%): at risk; rising: 25.6% in the last 20 school days vs 1.2% before; projected 11.9% by the last day of the calendar at the recent pace
+694,S383865,ES-C,2,early outreach,at risk,5,6,120,rising,,absent 6 of 120 days enrolled (5%): at risk; rising: 15.4% in the last 20 school days vs 3% before
+695,S424877,ES-B,4,early outreach,at risk,5,6,120,rising,,absent 6 of 120 days enrolled (5%): at risk; rising: 15.4% in the last 20 school days vs 3% before
+696,S917568,ES-A,3,early outreach,at risk,5,6,120,rising,,absent 6 of 120 days enrolled (5%): at risk; rising: 17.9% in the last 20 school days vs 2.5% before
+697,S106220,HS-A,12,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+698,S137831,HS-A,9,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+699,S201825,MS-A,8,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+700,S218398,MS-A,7,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+701,S247067,MS-A,7,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk; 11 of 12 absences on a Monday or Friday
+702,S310067,HS-A,9,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+703,S410503,HS-A,10,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+704,S622741,MS-A,6,universal,at risk,9.9,12,121,recovering,,"absent 12 of 121 days enrolled (9.9%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20; 9 of 12 absences on a Monday or Friday"
+705,S678109,HS-A,11,universal,at risk,9.9,12,121,recovering,,"absent 12 of 121 days enrolled (9.9%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+706,S758550,MS-A,7,universal,at risk,9.9,12,121,,,absent 12 of 121 days enrolled (9.9%): at risk
+707,S933970,HS-A,12,universal,at risk,9.8,6,61,recovering,,"absent 6 of 61 days enrolled (9.8%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+708,S311168,MS-A,6,universal,at risk,9.8,10.5,107,,,absent 10.5 of 107 days enrolled (9.8%): at risk; 11 of 11 absences on a Monday or Friday
+709,S164341,ES-B,K,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk
+710,S353374,ES-C,2,universal,at risk,9.6,11.5,120,recovering,,"absent 11.5 of 120 days enrolled (9.6%): at risk; improving: 18.3% in the first 30 school days, 0% in the last 20"
+711,S664408,ES-C,5,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk
+712,S699426,ES-B,3,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk; 10 of 12 absences on a Monday or Friday
+713,S712242,ES-C,K,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk
+714,S719299,ES-A,5,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk
+715,S740157,ES-B,3,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk; 12 of 12 absences on a Monday or Friday
+716,S940152,ES-A,1,universal,at risk,9.6,11.5,120,,,absent 11.5 of 120 days enrolled (9.6%): at risk
+717,S127816,MS-A,7,universal,at risk,9.5,2,21,,,absent 2 of 21 days enrolled (9.5%): at risk
+718,S121637,MS-A,8,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+719,S248724,MS-A,7,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk; 11 of 13 absences on a Monday or Friday
+720,S318081,HS-A,11,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+721,S390101,HS-A,11,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+722,S595489,MS-A,8,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+723,S681005,HS-A,11,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+724,S724902,HS-A,12,universal,at risk,9.5,11.5,121,,,absent 11.5 of 121 days enrolled (9.5%): at risk
+725,S082366,HS-A,11,universal,at risk,9.5,6.5,68.5,,,absent 6.5 of 68.5 days enrolled (9.5%): at risk
+726,S759471,ES-A,3,universal,at risk,9.3,4,43,,,absent 4 of 43 days enrolled (9.3%): at risk
+727,S286224,MS-A,6,universal,at risk,9.3,11.3,121,recovering,,"absent 11.3 of 121 days enrolled (9.3%): at risk; improving: 11.7% in the first 30 school days, 0% in the last 20"
+728,S439841,HS-A,11,universal,at risk,9.3,11.3,121,,,absent 11.3 of 121 days enrolled (9.3%): at risk
+729,S517689,HS-A,11,universal,at risk,9.3,11.3,121,,,absent 11.3 of 121 days enrolled (9.3%): at risk
+730,S408900,ES-B,3,universal,at risk,9.2,11,120,recovering,,"absent 11 of 120 days enrolled (9.2%): at risk; improving: 26.7% in the first 30 school days, 2.6% in the last 20; 8 school days absent in a row"
+731,S454807,ES-A,5,universal,at risk,9.2,11,120,,,absent 11 of 120 days enrolled (9.2%): at risk
+732,S472826,ES-A,3,universal,at risk,9.2,11,120,,,absent 11 of 120 days enrolled (9.2%): at risk; 10 of 12 absences on a Monday or Friday
+733,S672743,AP-A,11,universal,at risk,9.2,11,120,,,absent 11 of 120 days enrolled (9.2%): at risk
+734,S727137,ES-C,K,universal,at risk,9.2,11,120,,,absent 11 of 120 days enrolled (9.2%): at risk
+735,S863386,ES-B,5,universal,at risk,9.2,11,120,recovering,,"absent 11 of 120 days enrolled (9.2%): at risk; improving: 20% in the first 30 school days, 5.1% in the last 20; 5 school days absent in a row"
+736,S523789,MS-A,6,universal,at risk,9.1,10.5,115,recovering,,"absent 10.5 of 115 days enrolled (9.1%): at risk; improving: 11.7% in the first 30 school days, 0% in the last 20"
+737,S023276,HS-A,10,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk; 10 of 12 absences on a Monday or Friday
+738,S173576,MS-A,8,universal,at risk,9.1,11,121,recovering,,"absent 11 of 121 days enrolled (9.1%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+739,S202605,HS-A,11,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk; 7 school days absent in a row
+740,S270811,ES-B,1,universal,at risk,9.1,4,44,,,absent 4 of 44 days enrolled (9.1%): at risk
+741,S270896,HS-A,9,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+742,S385967,HS-A,10,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+743,S476679,MS-A,6,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+744,S486626,AP-A,10,universal,at risk,9.1,11,121,recovering,,"absent 11 of 121 days enrolled (9.1%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+745,S592583,MS-A,7,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk; 9 of 11 absences on a Monday or Friday
+746,S625815,MS-A,8,universal,at risk,9.1,11,121,recovering,,"absent 11 of 121 days enrolled (9.1%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+747,S657267,MS-A,7,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+748,S700486,HS-A,10,universal,at risk,9.1,1,11,,,absent 1 of 11 days enrolled (9.1%): at risk
+749,S712795,HS-A,12,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk; 9 of 11 absences on a Monday or Friday
+750,S727978,HS-A,11,universal,at risk,9.1,11,121,recovering,suspension review,"absent 11 of 121 days enrolled (9.1%): at risk; improving: 20% in the first 30 school days, 0% in the last 20; 6 of 11 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+751,S779300,HS-A,11,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+752,S907164,HS-A,12,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+753,S921958,HS-A,9,universal,at risk,9.1,11,121,,,absent 11 of 121 days enrolled (9.1%): at risk
+754,S354165,ES-B,2,universal,at risk,9,8.5,94,recovering,,"absent 8.5 of 94 days enrolled (9%): at risk; improving: 22% in the first 30 school days, 5.1% in the last 20"
+755,S892424,HS-A,12,universal,at risk,8.9,10.8,121,,,absent 10.8 of 121 days enrolled (8.9%): at risk; 10 of 12 absences on a Monday or Friday
+756,S045450,ES-C,2,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+757,S093536,ES-A,2,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+758,S254611,ES-C,4,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+759,S259056,ES-B,4,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+760,S305765,ES-B,4,universal,at risk,8.8,10.5,120,recovering,,"absent 10.5 of 120 days enrolled (8.8%): at risk; improving: 26.7% in the first 30 school days, 0% in the last 20"
+761,S357890,ES-C,5,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+762,S505505,ES-B,5,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+763,S592638,ES-A,3,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk; 11 of 11 absences on a Monday or Friday
+764,S793683,ES-A,3,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+765,S860501,ES-C,K,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+766,S889501,ES-C,4,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+767,S950459,ES-B,5,universal,at risk,8.8,10.5,120,,,absent 10.5 of 120 days enrolled (8.8%): at risk
+768,S925557,MS-A,7,universal,at risk,8.7,4.5,51.5,,,absent 4.5 of 51.5 days enrolled (8.7%): at risk
+769,S532037,HS-A,10,universal,at risk,8.7,2,23,,,absent 2 of 23 days enrolled (8.7%): at risk
+770,S333979,MS-A,6,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+771,S586599,HS-A,10,universal,at risk,8.7,10.5,121,recovering,,"absent 10.5 of 121 days enrolled (8.7%): at risk; improving: 35% in the first 30 school days, 0% in the last 20"
+772,S661752,AP-A,9,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+773,S703560,HS-A,11,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+774,S799584,MS-A,7,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+775,S828538,MS-A,6,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+776,S872451,HS-A,10,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+777,S889166,MS-A,6,universal,at risk,8.7,10.5,121,,,absent 10.5 of 121 days enrolled (8.7%): at risk
+778,S425423,MS-A,7,universal,at risk,8.5,8,94,recovering,,"absent 8 of 94 days enrolled (8.5%): at risk; improving: 10% in the first 30 school days, 0% in the last 20; 6 of 8 absences on a Monday or Friday"
+779,S270772,MS-A,7,universal,at risk,8.5,10.3,121,,,absent 10.3 of 121 days enrolled (8.5%): at risk
+780,S419597,HS-A,12,universal,at risk,8.4,7.5,89,,,absent 7.5 of 89 days enrolled (8.4%): at risk
+781,S148408,ES-B,3,universal,at risk,8.4,10,119,,,absent 10 of 119 days enrolled (8.4%): at risk
+782,S018128,ES-A,K,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+783,S073197,ES-B,4,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk; 9 of 10 absences on a Monday or Friday
+784,S135259,ES-C,1,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+785,S291582,ES-B,2,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+786,S309605,ES-A,2,universal,at risk,8.3,10,120,recovering,,"absent 10 of 120 days enrolled (8.3%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+787,S310436,ES-A,2,universal,at risk,8.3,10,120,recovering,,"absent 10 of 120 days enrolled (8.3%): at risk; improving: 16.7% in the first 30 school days, 5.1% in the last 20; 7 of 10 absences on a Monday or Friday"
+788,S341531,ES-B,3,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+789,S352071,ES-B,5,universal,at risk,8.3,10,120,recovering,,"absent 10 of 120 days enrolled (8.3%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+790,S357534,HS-A,10,universal,at risk,8.3,2,24,,,absent 2 of 24 days enrolled (8.3%): at risk
+791,S424741,ES-C,1,universal,at risk,8.3,1,12,,,absent 1 of 12 days enrolled (8.3%): at risk
+792,S514840,ES-C,1,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+793,S538121,ES-C,3,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+794,S568703,ES-B,2,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+795,S640454,ES-A,5,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+796,S826303,ES-C,5,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk; 6 school days absent in a row
+797,S921531,ES-B,2,universal,at risk,8.3,10,120,recovering,,"absent 10 of 120 days enrolled (8.3%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+798,S964877,ES-B,3,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk; 5 school days absent in a row
+799,S967657,AP-A,12,universal,at risk,8.3,10,120,recovering,,"absent 10 of 120 days enrolled (8.3%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+800,S976873,ES-A,4,universal,at risk,8.3,10,120,,,absent 10 of 120 days enrolled (8.3%): at risk
+801,S053942,HS-A,11,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+802,S092402,MS-A,7,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+803,S095214,MS-A,6,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+804,S096704,MS-A,7,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+805,S096855,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk; 10 of 10 absences on a Monday or Friday
+806,S142374,MS-A,8,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+807,S166774,HS-A,12,universal,at risk,8.3,10,121,recovering,,"absent 10 of 121 days enrolled (8.3%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+808,S200758,MS-A,6,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+809,S227914,HS-A,12,universal,at risk,8.3,10,121,recovering,,"absent 10 of 121 days enrolled (8.3%): at risk; improving: 16.7% in the first 30 school days, 5% in the last 20"
+810,S266680,HS-A,12,universal,at risk,8.3,10,121,recovering,,"absent 10 of 121 days enrolled (8.3%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+811,S408198,HS-A,11,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+812,S436116,HS-A,11,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+813,S446548,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+814,S459116,HS-A,11,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+815,S498530,HS-A,10,universal,at risk,8.3,10,121,,suspension review,"absent 10 of 121 days enrolled (8.3%): at risk; 7 of 10 absences on a Monday or Friday; 7 of 10 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+816,S548472,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+817,S597739,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+818,S664571,AP-A,10,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+819,S765833,HS-A,10,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk; 6 school days absent in a row
+820,S786053,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk; 7 of 10 absences on a Monday or Friday
+821,S787464,HS-A,11,universal,at risk,8.3,10,121,,suspension review,"absent 10 of 121 days enrolled (8.3%): at risk; 5 of 10 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+822,S807123,HS-A,11,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+823,S810059,HS-A,12,universal,at risk,8.3,10,121,recovering,,"absent 10 of 121 days enrolled (8.3%): at risk; improving: 23.3% in the first 30 school days, 5% in the last 20"
+824,S876149,HS-A,9,universal,at risk,8.3,10,121,,,absent 10 of 121 days enrolled (8.3%): at risk
+825,S701779,ES-B,K,universal,at risk,8.2,8.5,104,,,absent 8.5 of 104 days enrolled (8.2%): at risk
+826,S987890,ES-C,5,universal,at risk,8.1,9.8,120,,,absent 9.8 of 120 days enrolled (8.1%): at risk
+827,S040481,ES-C,2,universal,at risk,8.1,9.5,118,,,absent 9.5 of 118 days enrolled (8.1%): at risk; 7 school days absent in a row
+828,S079229,ES-B,1,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk; 10 of 10 absences on a Monday or Friday
+829,S143461,ES-B,4,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+830,S167195,ES-C,1,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+831,S584255,ES-A,K,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+832,S632742,ES-C,4,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+833,S716605,ES-B,2,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+834,S781884,ES-A,3,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+835,S881137,ES-C,5,universal,at risk,7.9,9.5,120,,,absent 9.5 of 120 days enrolled (7.9%): at risk
+836,S539870,ES-B,K,universal,at risk,7.9,5,63.5,,,absent 5 of 63.5 days enrolled (7.9%): at risk
+837,S140462,MS-A,7,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+838,S200073,HS-A,10,universal,at risk,7.9,9.5,121,recovering,,"absent 9.5 of 121 days enrolled (7.9%): at risk; improving: 26.7% in the first 30 school days, 0% in the last 20"
+839,S235880,HS-A,11,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+840,S292637,HS-A,10,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+841,S663274,HS-A,9,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+842,S799045,MS-A,7,universal,at risk,7.9,9.5,121,,suspension review,"absent 9.5 of 121 days enrolled (7.9%): at risk; 6 of 9.5 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+843,S839784,MS-A,7,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+844,S944148,HS-A,12,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk
+845,S961991,HS-A,9,universal,at risk,7.9,9.5,121,,,absent 9.5 of 121 days enrolled (7.9%): at risk; 5 school days absent in a row
+846,S080203,HS-A,10,universal,at risk,7.8,4,51,,,absent 4 of 51 days enrolled (7.8%): at risk
+847,S434561,MS-A,6,universal,at risk,7.8,8,102,recovering,,"absent 8 of 102 days enrolled (7.8%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+848,S488246,MS-A,6,universal,at risk,7.8,4,51,recovering,,"absent 4 of 51 days enrolled (7.8%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+849,S761037,ES-B,2,universal,at risk,7.6,9,119,recovering,,"absent 9 of 119 days enrolled (7.6%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+850,S086171,MS-A,8,universal,at risk,7.5,5.5,73,recovering,,"absent 5.5 of 73 days enrolled (7.5%): at risk; improving: 10.2% in the first 30 school days, 0% in the last 20"
+851,S007119,ES-B,2,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+852,S102021,ES-B,2,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+853,S102973,ES-B,1,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk; 7 of 10 absences on a Monday or Friday
+854,S308601,ES-B,3,universal,at risk,7.5,9,120,recovering,,"absent 9 of 120 days enrolled (7.5%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+855,S379633,ES-A,K,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+856,S384856,ES-A,K,universal,at risk,7.5,9,120,recovering,,"absent 9 of 120 days enrolled (7.5%): at risk; improving: 26.7% in the first 30 school days, 5.1% in the last 20; 7 school days absent in a row"
+857,S390354,ES-A,K,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk; 7 school days absent in a row
+858,S464245,AP-A,10,universal,at risk,7.5,9,120,recovering,,"absent 9 of 120 days enrolled (7.5%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+859,S478900,ES-B,2,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+860,S576062,ES-B,K,universal,at risk,7.5,9,120,recovering,,"absent 9 of 120 days enrolled (7.5%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+861,S627633,ES-A,1,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+862,S665497,ES-B,2,universal,at risk,7.5,9,120,recovering,,"absent 9 of 120 days enrolled (7.5%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+863,S779270,ES-B,1,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+864,S810209,ES-C,1,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+865,S854093,ES-B,K,universal,at risk,7.5,9,120,,,absent 9 of 120 days enrolled (7.5%): at risk
+866,S001370,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+867,S024407,HS-A,10,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+868,S035865,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+869,S117835,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+870,S120104,HS-A,12,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+871,S121619,HS-A,10,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+872,S154841,AP-A,10,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+873,S206709,HS-A,12,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+874,S211301,HS-A,10,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk; 7 of 9 absences on a Monday or Friday
+875,S346115,MS-A,7,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+876,S398624,MS-A,7,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+877,S424839,HS-A,11,universal,at risk,7.4,9,121,recovering,,"absent 9 of 121 days enrolled (7.4%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20; 7 school days absent in a row"
+878,S475198,MS-A,7,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+879,S515667,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+880,S530172,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+881,S537452,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+882,S545718,MS-A,6,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+883,S563273,MS-A,8,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+884,S566192,HS-A,9,universal,at risk,7.4,9,121,recovering,,"absent 9 of 121 days enrolled (7.4%): at risk; improving: 16.7% in the first 30 school days, 5% in the last 20"
+885,S595042,MS-A,6,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+886,S600458,HS-A,12,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+887,S614418,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+888,S667531,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+889,S696715,HS-A,9,universal,at risk,7.4,9,121,recovering,,"absent 9 of 121 days enrolled (7.4%): at risk; improving: 26.7% in the first 30 school days, 0% in the last 20"
+890,S718809,HS-A,9,universal,at risk,7.4,9,121,recovering,,"absent 9 of 121 days enrolled (7.4%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+891,S744276,MS-A,6,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+892,S756549,HS-A,10,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk; 6 school days absent in a row
+893,S768935,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk; 8 of 9 absences on a Monday or Friday
+894,S769160,MS-A,7,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+895,S806405,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+896,S807382,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+897,S828220,MS-A,8,universal,at risk,7.4,9,121,recovering,,"absent 9 of 121 days enrolled (7.4%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+898,S870750,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+899,S931049,MS-A,8,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+900,S939934,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+901,S981470,HS-A,9,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+902,S984536,HS-A,11,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+903,S994780,MS-A,7,universal,at risk,7.4,9,121,,,absent 9 of 121 days enrolled (7.4%): at risk
+904,S440335,MS-A,6,universal,at risk,7.3,5.5,75,recovering,,"absent 5.5 of 75 days enrolled (7.3%): at risk; improving: 11.9% in the first 30 school days, 0% in the last 20"
+905,S671917,ES-C,5,universal,at risk,7.3,8.8,120,,,absent 8.8 of 120 days enrolled (7.3%): at risk
+906,S759028,HS-A,12,universal,at risk,7.2,8,111,,,absent 8 of 111 days enrolled (7.2%): at risk
+907,S985184,ES-C,3,universal,at risk,7.2,8,111,,,absent 8 of 111 days enrolled (7.2%): at risk
+908,S065815,AP-A,12,universal,at risk,7.1,8.5,119,,,absent 8.5 of 119 days enrolled (7.1%): at risk
+909,S774079,ES-B,K,universal,at risk,7.1,8.5,119,,,absent 8.5 of 119 days enrolled (7.1%): at risk
+910,S824305,HS-A,9,universal,at risk,7.1,5,70,,,absent 5 of 70 days enrolled (7.1%): at risk
+911,S016900,ES-C,1,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+912,S213020,ES-C,3,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+913,S381461,ES-B,4,universal,at risk,7.1,8.5,120,recovering,,"absent 8.5 of 120 days enrolled (7.1%): at risk; improving: 16.7% in the first 30 school days, 5.1% in the last 20; 5 school days absent in a row"
+914,S386009,ES-C,K,universal,at risk,7.1,8.5,120,recovering,,"absent 8.5 of 120 days enrolled (7.1%): at risk; improving: 18.3% in the first 30 school days, 5.1% in the last 20"
+915,S431636,ES-B,4,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk; 7 school days absent in a row
+916,S462705,ES-A,1,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+917,S497374,ES-A,K,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+918,S921702,ES-A,5,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+919,S948273,ES-C,5,universal,at risk,7.1,8.5,120,,,absent 8.5 of 120 days enrolled (7.1%): at risk
+920,S027864,HS-A,12,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+921,S037085,HS-A,10,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+922,S050654,HS-A,12,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+923,S243947,MS-A,6,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+924,S312243,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+925,S415710,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+926,S458386,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+927,S476111,HS-A,9,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk; 9 of 9 absences on a Monday or Friday
+928,S533879,HS-A,9,universal,at risk,7,8.5,121,recovering,,"absent 8.5 of 121 days enrolled (7%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+929,S554684,HS-A,11,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk; 8 of 9 absences on a Monday or Friday
+930,S634300,MS-A,7,universal,at risk,7,8.5,121,recovering,,"absent 8.5 of 121 days enrolled (7%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+931,S699718,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+932,S782330,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+933,S823305,MS-A,6,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+934,S906099,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+935,S908524,HS-A,11,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+936,S927591,HS-A,12,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+937,S934331,AP-A,12,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+938,S967696,MS-A,7,universal,at risk,7,8.5,121,,,absent 8.5 of 121 days enrolled (7%): at risk
+939,S607102,ES-B,3,universal,at risk,6.9,8.3,120,,,absent 8.3 of 120 days enrolled (6.9%): at risk
+940,S496591,MS-A,8,universal,at risk,6.9,7,102,,,absent 7 of 102 days enrolled (6.9%): at risk
+941,S521853,HS-A,9,universal,at risk,6.8,5,73,,,absent 5 of 73 days enrolled (6.8%): at risk; 5 of 5 absences on a Monday or Friday
+942,S231049,MS-A,6,universal,at risk,6.8,8.3,121,,,absent 8.3 of 121 days enrolled (6.8%): at risk; 8 of 9 absences on a Monday or Friday
+943,S412655,HS-A,9,universal,at risk,6.8,8.3,121,,,absent 8.3 of 121 days enrolled (6.8%): at risk
+944,S933074,MS-A,6,universal,at risk,6.8,8.3,121,,,absent 8.3 of 121 days enrolled (6.8%): at risk
+945,S011220,ES-B,5,universal,at risk,6.8,7,103,,,absent 7 of 103 days enrolled (6.8%): at risk
+946,S672134,ES-A,1,universal,at risk,6.8,7,103.5,,,absent 7 of 103.5 days enrolled (6.8%): at risk; 6 school days absent in a row
+947,S015648,ES-A,1,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+948,S068753,ES-A,4,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+949,S130338,ES-C,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+950,S175278,ES-B,K,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 6 of 8 absences on a Monday or Friday
+951,S175438,AP-A,12,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+952,S326235,ES-A,5,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 6 of 8 absences on a Monday or Friday
+953,S334595,ES-B,5,universal,at risk,6.7,8,120,recovering,,"absent 8 of 120 days enrolled (6.7%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+954,S365423,ES-B,5,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 6 of 8 absences on a Monday or Friday
+955,S390619,ES-B,K,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+956,S397222,ES-C,5,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+957,S460851,ES-A,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+958,S481126,ES-C,K,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+959,S530585,ES-B,5,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+960,S540379,ES-C,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+961,S606943,ES-C,4,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+962,S665499,ES-A,4,universal,at risk,6.7,8,120,recovering,,"absent 8 of 120 days enrolled (6.7%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+963,S841223,ES-B,1,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 5 school days absent in a row
+964,S847900,ES-A,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+965,S887947,ES-A,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 7 of 8 absences on a Monday or Friday
+966,S908939,ES-C,2,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk; 6 of 8 absences on a Monday or Friday
+967,S920186,ES-C,5,universal,at risk,6.7,8,120,,,absent 8 of 120 days enrolled (6.7%): at risk
+968,S013803,HS-A,9,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+969,S089502,MS-A,7,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+970,S117432,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+971,S155239,HS-A,11,universal,at risk,6.6,8,121,recovering,,"absent 8 of 121 days enrolled (6.6%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+972,S183818,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk; 6 of 8 absences on a Monday or Friday
+973,S225733,MS-A,8,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+974,S310409,MS-A,6,universal,at risk,6.6,8,121,recovering,,"absent 8 of 121 days enrolled (6.6%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+975,S314287,MS-A,8,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+976,S335714,HS-A,12,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+977,S424864,HS-A,12,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+978,S441078,MS-A,6,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+979,S451086,MS-A,8,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+980,S451353,MS-A,7,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+981,S470859,MS-A,6,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+982,S472295,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+983,S486898,HS-A,12,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+984,S512671,HS-A,12,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk; 6 of 8 absences on a Monday or Friday
+985,S611855,HS-A,10,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+986,S681253,HS-A,12,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+987,S682916,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+988,S735033,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+989,S741833,HS-A,9,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+990,S789337,HS-A,10,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+991,S805341,HS-A,9,universal,at risk,6.6,8,121,recovering,,"absent 8 of 121 days enrolled (6.6%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+992,S825824,MS-A,8,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+993,S827528,HS-A,10,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+994,S857564,HS-A,11,universal,at risk,6.6,8,121,recovering,,"absent 8 of 121 days enrolled (6.6%): at risk; improving: 20% in the first 30 school days, 5% in the last 20"
+995,S878740,HS-A,11,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+996,S935135,HS-A,10,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+997,S985318,MS-A,8,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk
+998,S991612,HS-A,10,universal,at risk,6.6,8,121,,,absent 8 of 121 days enrolled (6.6%): at risk; 7 of 8 absences on a Monday or Friday
+999,S748998,ES-B,2,universal,at risk,6.6,3,45.5,,,absent 3 of 45.5 days enrolled (6.6%): at risk
+1000,S089066,MS-A,6,universal,at risk,6.6,4,61,recovering,,"absent 4 of 61 days enrolled (6.6%): at risk; improving: 10.3% in the first 30 school days, 0% in the last 20"
+1001,S246856,ES-B,K,universal,at risk,6.5,7.8,120,,,absent 7.8 of 120 days enrolled (6.5%): at risk
+1002,S954004,HS-A,12,universal,at risk,6.4,7.8,121,recovering,,"absent 7.8 of 121 days enrolled (6.4%): at risk; improving: 21.7% in the first 30 school days, 0% in the last 20"
+1003,S400841,ES-C,5,universal,at risk,6.3,7.5,119,recovering,,"absent 7.5 of 119 days enrolled (6.3%): at risk; improving: 23.3% in the first 30 school days, 2.6% in the last 20"
+1004,S835809,AP-A,11,universal,at risk,6.3,7.5,119,,,absent 7.5 of 119 days enrolled (6.3%): at risk
+1005,S869117,AP-A,11,universal,at risk,6.3,7.5,119,,,absent 7.5 of 119 days enrolled (6.3%): at risk
+1006,S050751,ES-C,4,universal,at risk,6.3,7.5,120,recovering,,"absent 7.5 of 120 days enrolled (6.3%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1007,S198518,ES-B,3,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1008,S215437,ES-B,5,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1009,S305120,ES-B,5,universal,at risk,6.3,7.5,120,recovering,,"absent 7.5 of 120 days enrolled (6.3%): at risk; improving: 20% in the first 30 school days, 5.1% in the last 20"
+1010,S545128,ES-C,4,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk; 6 of 8 absences on a Monday or Friday
+1011,S545632,ES-C,K,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1012,S585096,ES-C,K,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1013,S603854,ES-C,K,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1014,S607031,ES-A,1,universal,at risk,6.3,7.5,120,recovering,,"absent 7.5 of 120 days enrolled (6.3%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1015,S612836,ES-C,4,universal,at risk,6.3,7.5,120,recovering,,"absent 7.5 of 120 days enrolled (6.3%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+1016,S663161,ES-B,4,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk; 5 school days absent in a row
+1017,S679885,ES-A,1,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1018,S786884,ES-C,K,universal,at risk,6.3,7.5,120,,,absent 7.5 of 120 days enrolled (6.3%): at risk
+1019,S972493,ES-B,K,universal,at risk,6.3,7.5,120,recovering,,"absent 7.5 of 120 days enrolled (6.3%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20; 6 school days absent in a row"
+1020,S005624,HS-A,9,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk; 6 of 8 absences on a Monday or Friday
+1021,S065439,HS-A,12,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1022,S074285,AP-A,9,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1023,S110298,HS-A,9,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1024,S215804,MS-A,7,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1025,S298742,HS-A,10,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1026,S322117,HS-A,12,universal,at risk,6.2,7.5,121,recovering,,"absent 7.5 of 121 days enrolled (6.2%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20; 5 school days absent in a row"
+1027,S342102,MS-A,8,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1028,S391496,HS-A,11,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1029,S429822,HS-A,9,universal,at risk,6.2,7.5,121,recovering,,"absent 7.5 of 121 days enrolled (6.2%): at risk; improving: 21.7% in the first 30 school days, 0% in the last 20"
+1030,S579365,MS-A,8,universal,at risk,6.2,7.5,121,recovering,,"absent 7.5 of 121 days enrolled (6.2%): at risk; improving: 20% in the first 30 school days, 2.5% in the last 20"
+1031,S581242,HS-A,12,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1032,S639391,HS-A,11,universal,at risk,6.2,7.5,121,recovering,,"absent 7.5 of 121 days enrolled (6.2%): at risk; improving: 20% in the first 30 school days, 5% in the last 20"
+1033,S649576,HS-A,11,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1034,S658440,HS-A,12,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1035,S851208,HS-A,10,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk; 6 of 8 absences on a Monday or Friday
+1036,S881334,MS-A,7,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1037,S953109,MS-A,6,universal,at risk,6.2,7.5,121,,,absent 7.5 of 121 days enrolled (6.2%): at risk
+1038,S571735,ES-C,1,universal,at risk,6.2,3,48.5,,,absent 3 of 48.5 days enrolled (6.2%): at risk
+1039,S415089,MS-A,7,universal,at risk,6.1,3.5,57,,,absent 3.5 of 57 days enrolled (6.1%): at risk
+1040,S304642,ES-A,4,universal,at risk,6.1,3,49,recovering,,"absent 3 of 49 days enrolled (6.1%): at risk; improving: 10.2% in the first 30 school days, 0% in the last 20"
+1041,S933604,MS-A,6,universal,at risk,6.1,5,82,,,absent 5 of 82 days enrolled (6.1%): at risk
+1042,S336331,ES-B,5,universal,at risk,6,7.3,120,,,absent 7.3 of 120 days enrolled (6%): at risk
+1043,S617435,ES-A,1,universal,at risk,6,7.3,120,,,absent 7.3 of 120 days enrolled (6%): at risk
+1044,S588728,HS-A,11,universal,at risk,6,7.3,121,,,absent 7.3 of 121 days enrolled (6%): at risk
+1045,S886773,HS-A,9,universal,at risk,5.9,3,50.5,,,absent 3 of 50.5 days enrolled (5.9%): at risk
+1046,S056855,MS-A,8,universal,at risk,5.9,2,34,,,absent 2 of 34 days enrolled (5.9%): at risk
+1047,S656468,ES-A,5,universal,at risk,5.9,7,119,,,absent 7 of 119 days enrolled (5.9%): at risk
+1048,S071905,ES-B,5,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+1049,S099680,AP-A,11,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1050,S128247,ES-B,1,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1051,S137822,ES-B,3,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+1052,S189020,ES-C,4,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1053,S189970,ES-C,4,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1054,S215109,ES-B,2,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk; 5 school days absent in a row
+1055,S252214,ES-C,K,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1056,S279815,ES-C,5,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1057,S298907,ES-B,K,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1058,S300500,ES-A,K,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1059,S323205,ES-C,1,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1060,S384479,ES-A,5,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1061,S409001,ES-A,K,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 23.3% in the first 30 school days, 0% in the last 20"
+1062,S454699,ES-B,4,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1063,S533429,ES-B,1,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1064,S567887,ES-A,5,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1065,S567971,ES-A,5,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1066,S614157,ES-A,3,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+1067,S634381,ES-A,4,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1068,S643114,ES-C,K,universal,at risk,5.8,7,120,recovering,,"absent 7 of 120 days enrolled (5.8%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1069,S707784,ES-A,1,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1070,S792039,ES-B,K,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1071,S844861,ES-A,4,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1072,S923742,ES-B,5,universal,at risk,5.8,7,120,,,absent 7 of 120 days enrolled (5.8%): at risk
+1073,S158662,HS-A,12,universal,at risk,5.8,6,103,,,absent 6 of 103 days enrolled (5.8%): at risk
+1074,S034970,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1075,S035106,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1076,S040661,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1077,S045655,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1078,S065786,HS-A,12,universal,at risk,5.8,7,121,,suspension review,"absent 7 of 121 days enrolled (5.8%): at risk; 7 of 7 days absent were suspensions: a separate conversation about discipline practice, not attendance outreach alone"
+1079,S067243,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 7 absences on a Monday or Friday
+1080,S093817,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1081,S126092,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 7 absences on a Monday or Friday
+1082,S127733,HS-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1083,S140994,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1084,S145788,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1085,S157186,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1086,S157806,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1087,S168593,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1088,S168789,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1089,S194356,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1090,S195309,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1091,S268108,AP-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1092,S273279,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 8 absences on a Monday or Friday
+1093,S281871,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1094,S285824,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1095,S299305,HS-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1096,S330987,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1097,S345533,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 8 absences on a Monday or Friday
+1098,S345865,HS-A,12,universal,at risk,5.8,7,121,recovering,,"absent 7 of 121 days enrolled (5.8%): at risk; improving: 16.7% in the first 30 school days, 2.5% in the last 20"
+1099,S396893,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1100,S403774,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1101,S421644,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 7 absences on a Monday or Friday
+1102,S453788,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1103,S599586,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1104,S600480,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1105,S618345,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 8 absences on a Monday or Friday
+1106,S628218,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1107,S658770,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1108,S705272,HS-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1109,S718782,MS-A,8,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1110,S731000,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1111,S734779,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 6 of 7 absences on a Monday or Friday
+1112,S748955,AP-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1113,S786712,MS-A,8,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1114,S797328,HS-A,12,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1115,S805911,HS-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1116,S839039,HS-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1117,S883000,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1118,S914300,AP-A,10,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1119,S920488,HS-A,9,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1120,S940484,HS-A,11,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk; 5 of 7 absences on a Monday or Friday
+1121,S944708,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1122,S966337,MS-A,7,universal,at risk,5.8,7,121,,,absent 7 of 121 days enrolled (5.8%): at risk
+1123,S980159,MS-A,7,universal,at risk,5.8,7,121,recovering,,"absent 7 of 121 days enrolled (5.8%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+1124,S401625,HS-A,11,universal,at risk,5.8,6,104,,,absent 6 of 104 days enrolled (5.8%): at risk
+1125,S091944,ES-B,1,universal,at risk,5.7,1,17.5,,,absent 1 of 17.5 days enrolled (5.7%): at risk
+1126,S774498,HS-A,10,universal,at risk,5.7,6,106,,,absent 6 of 106 days enrolled (5.7%): at risk
+1127,S737043,HS-A,11,universal,at risk,5.6,5,89,,,absent 5 of 89 days enrolled (5.6%): at risk
+1128,S036074,ES-B,3,universal,at risk,5.6,6,107,recovering,,"absent 6 of 107 days enrolled (5.6%): at risk; improving: 10.2% in the first 30 school days, 0% in the last 20"
+1129,S803837,HS-A,9,universal,at risk,5.6,6,107,,,absent 6 of 107 days enrolled (5.6%): at risk
+1130,S389748,ES-A,4,universal,at risk,5.6,4.5,80.5,,,absent 4.5 of 80.5 days enrolled (5.6%): at risk
+1131,S803003,HS-A,12,universal,at risk,5.6,6.8,121,,,absent 6.8 of 121 days enrolled (5.6%): at risk
+1132,S460560,HS-A,11,universal,at risk,5.6,2,36,,,absent 2 of 36 days enrolled (5.6%): at risk
+1133,S846815,HS-A,11,universal,at risk,5.6,1,18,,,absent 1 of 18 days enrolled (5.6%): at risk
+1134,S586336,MS-A,6,universal,at risk,5.5,3.5,64,,,absent 3.5 of 64 days enrolled (5.5%): at risk
+1135,S005543,ES-C,4,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1136,S008640,ES-C,1,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1137,S018067,ES-B,2,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1138,S296794,ES-B,4,universal,at risk,5.4,6.5,120,recovering,,"absent 6.5 of 120 days enrolled (5.4%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1139,S325879,ES-A,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1140,S357481,ES-C,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1141,S402604,ES-B,5,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1142,S437608,ES-C,2,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1143,S457180,ES-C,4,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1144,S469632,ES-A,1,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1145,S478263,ES-C,1,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1146,S549786,ES-A,5,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1147,S562513,ES-B,1,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1148,S564655,ES-B,4,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1149,S605796,ES-A,5,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1150,S676968,ES-A,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1151,S682208,ES-A,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1152,S721551,ES-B,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk
+1153,S936830,ES-A,1,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk; 5 of 7 absences on a Monday or Friday
+1154,S977640,ES-B,K,universal,at risk,5.4,6.5,120,,,absent 6.5 of 120 days enrolled (5.4%): at risk; 6 of 7 absences on a Monday or Friday
+1155,S000058,HS-A,9,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1156,S009246,HS-A,9,universal,at risk,5.4,6.5,121,recovering,,"absent 6.5 of 121 days enrolled (5.4%): at risk; improving: 20% in the first 30 school days, 0% in the last 20; 6 school days absent in a row"
+1157,S074698,HS-A,12,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1158,S105786,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk; 6 of 7 absences on a Monday or Friday
+1159,S191141,MS-A,8,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1160,S214227,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1161,S215183,MS-A,6,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1162,S232367,MS-A,8,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1163,S286071,MS-A,7,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1164,S308599,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1165,S345765,HS-A,9,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1166,S620575,MS-A,8,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1167,S635401,MS-A,7,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1168,S698456,HS-A,10,universal,at risk,5.4,6.5,121,recovering,,"absent 6.5 of 121 days enrolled (5.4%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1169,S705692,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1170,S721596,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1171,S792660,MS-A,6,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1172,S807644,HS-A,9,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1173,S815058,HS-A,11,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1174,S901945,HS-A,10,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk; 5 of 7 absences on a Monday or Friday
+1175,S902488,MS-A,6,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk; 6 of 7 absences on a Monday or Friday
+1176,S979583,HS-A,10,universal,at risk,5.4,6.5,121,,,absent 6.5 of 121 days enrolled (5.4%): at risk
+1177,S372403,MS-A,6,universal,at risk,5.4,6,112,recovering,,"absent 6 of 112 days enrolled (5.4%): at risk; improving: 10% in the first 30 school days, 0% in the last 20"
+1178,S738424,ES-B,3,universal,at risk,5.2,6.3,120,,,absent 6.3 of 120 days enrolled (5.2%): at risk
+1179,S926097,ES-C,3,universal,at risk,5.2,2,38.5,,,absent 2 of 38.5 days enrolled (5.2%): at risk
+1180,S013074,ES-A,2,universal,at risk,5.2,4.8,92,recovering,,"absent 4.8 of 92 days enrolled (5.2%): at risk; improving: 11.9% in the first 30 school days, 0% in the last 20"
+1181,S272620,MS-A,8,universal,at risk,5.1,3.5,68,,,absent 3.5 of 68 days enrolled (5.1%): at risk
+1182,S888998,ES-A,4,universal,at risk,5.1,5.5,107,,,absent 5.5 of 107 days enrolled (5.1%): at risk
+1183,S156531,ES-A,1,universal,at risk,5.1,1,19.5,,,absent 1 of 19.5 days enrolled (5.1%): at risk
+1184,S940219,ES-A,1,universal,at risk,5.1,5,98,,,absent 5 of 98 days enrolled (5.1%): at risk
+1185,S841284,MS-A,8,universal,at risk,5.1,4,79,,,absent 4 of 79 days enrolled (5.1%): at risk
+1186,S712407,AP-A,11,universal,at risk,5,6,119,,,absent 6 of 119 days enrolled (5%): at risk
+1187,S011772,MS-A,6,universal,at risk,5,4,80,,,absent 4 of 80 days enrolled (5%): at risk
+1188,S034587,ES-C,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1189,S050082,ES-B,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1190,S107129,ES-A,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1191,S128328,ES-C,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1192,S174286,ES-A,K,universal,at risk,5,6,120,recovering,,"absent 6 of 120 days enrolled (5%): at risk; improving: 13.3% in the first 30 school days, 0% in the last 20"
+1193,S185775,AP-A,11,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1194,S210678,ES-C,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1195,S216310,ES-B,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1196,S230885,ES-B,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1197,S231671,ES-B,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1198,S244957,ES-B,2,universal,at risk,5,6,120,recovering,,"absent 6 of 120 days enrolled (5%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+1199,S265845,ES-C,2,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1200,S270247,ES-A,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1201,S305594,ES-A,4,universal,at risk,5,6,120,recovering,,"absent 6 of 120 days enrolled (5%): at risk; improving: 16.7% in the first 30 school days, 0% in the last 20"
+1202,S382639,ES-B,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1203,S446939,ES-B,5,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1204,S466492,ES-B,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1205,S477645,ES-B,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1206,S490516,ES-C,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1207,S494363,ES-B,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1208,S506935,ES-B,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1209,S513805,ES-C,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1210,S561202,ES-A,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1211,S600934,ES-B,2,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1212,S601906,ES-A,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1213,S606749,ES-B,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1214,S656292,ES-A,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1215,S685198,ES-C,4,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1216,S730567,ES-A,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1217,S734710,ES-A,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1218,S738619,ES-C,2,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1219,S794539,ES-B,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1220,S799498,ES-B,2,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1221,S808781,ES-C,3,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1222,S839523,ES-B,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1223,S847475,ES-B,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk; 5 of 6 absences on a Monday or Friday
+1224,S914765,ES-C,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1225,S918537,ES-C,5,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1226,S937455,ES-C,1,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1227,S939440,ES-A,K,universal,at risk,5,6,120,recovering,,"absent 6 of 120 days enrolled (5%): at risk; improving: 20% in the first 30 school days, 0% in the last 20"
+1228,S986467,ES-B,K,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1229,S988465,ES-A,2,universal,at risk,5,6,120,,,absent 6 of 120 days enrolled (5%): at risk
+1230,S031689,HS-A,9,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1231,S132595,HS-A,11,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1232,S295180,MS-A,8,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1233,S332985,HS-A,11,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1234,S363790,AP-A,12,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 20% in the last 20 school days vs 2% before
+1235,S764275,HS-A,11,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1236,S824382,MS-A,7,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1237,S919491,MS-A,8,universal,satisfactory,5,6,121,rising,,absent 6 of 121 days enrolled (5%): satisfactory; rising: 15% in the last 20 school days vs 3% before
+1238,S502740,HS-A,11,universal,satisfactory,4.5,5.5,121,rising,,absent 5.5 of 121 days enrolled (4.5%): satisfactory; rising: 15% in the last 20 school days vs 2.5% before
+1239,S823768,HS-A,10,universal,satisfactory,4.5,5.5,121,rising,,absent 5.5 of 121 days enrolled (4.5%): satisfactory; rising: 15% in the last 20 school days vs 2.5% before
+1240,S035105,ES-A,K,universal,satisfactory,4.2,5,120,rising,,absent 5 of 120 days enrolled (4.2%): satisfactory; rising: 17.9% in the last 20 school days vs 1.5% before
+1241,S042630,ES-B,1,universal,satisfactory,4.2,5,120,rising,,absent 5 of 120 days enrolled (4.2%): satisfactory; rising: 15.4% in the last 20 school days vs 2% before
+1242,S159089,ES-C,1,universal,satisfactory,4.2,5,120,rising,,absent 5 of 120 days enrolled (4.2%): satisfactory; rising: 15.4% in the last 20 school days vs 2% before
+1243,S266114,ES-B,K,universal,satisfactory,4.2,5,120,rising,,absent 5 of 120 days enrolled (4.2%): satisfactory; rising: 15.4% in the last 20 school days vs 2% before
+1244,S288494,ES-A,1,universal,satisfactory,4.2,5,120,rising,,absent 5 of 120 days enrolled (4.2%): satisfactory; rising: 20.5% in the last 20 school days vs 1% before
+1245,S001803,HS-A,10,universal,satisfactory,4.1,5,121,rising,,absent 5 of 121 days enrolled (4.1%): satisfactory; rising: 15% in the last 20 school days vs 2% before
+1246,S023058,MS-A,8,universal,satisfactory,4.1,5,121,rising,,absent 5 of 121 days enrolled (4.1%): satisfactory; rising: 15% in the last 20 school days vs 2% before
+1247,S264658,HS-A,11,universal,satisfactory,4.1,5,121,rising,,absent 5 of 121 days enrolled (4.1%): satisfactory; rising: 15% in the last 20 school days vs 2% before
+1248,S392659,MS-A,6,universal,satisfactory,4.1,5,121,rising,,absent 5 of 121 days enrolled (4.1%): satisfactory; rising: 12.5% in the last 20 school days vs 2.5% before
+1249,S895713,MS-A,7,universal,satisfactory,4.1,5,121,rising,,absent 5 of 121 days enrolled (4.1%): satisfactory; rising: 15% in the last 20 school days vs 2% before
+1250,S325601,HS-A,9,universal,satisfactory,3.7,4.5,121,rising,,absent 4.5 of 121 days enrolled (3.7%): satisfactory; rising: 20% in the last 20 school days vs 0.5% before
+1251,S327393,HS-A,10,universal,satisfactory,3.7,4.5,121,rising,,absent 4.5 of 121 days enrolled (3.7%): satisfactory; rising: 12.5% in the last 20 school days vs 2% before
+1252,S561339,MS-A,6,universal,satisfactory,3.7,4.5,121,rising,,absent 4.5 of 121 days enrolled (3.7%): satisfactory; rising: 15% in the last 20 school days vs 1.5% before
+1253,S936606,HS-A,9,universal,satisfactory,3.7,4.5,121,rising,,absent 4.5 of 121 days enrolled (3.7%): satisfactory; rising: 15% in the last 20 school days vs 1.5% before
+1254,S970730,HS-A,12,universal,satisfactory,3.7,4.5,121,rising,,absent 4.5 of 121 days enrolled (3.7%): satisfactory; rising: 15% in the last 20 school days vs 1.5% before; 4 of 5 absences on a Monday or Friday
+1255,S215923,MS-A,8,universal,satisfactory,3.4,4,118,rising,,absent 4 of 118 days enrolled (3.4%): satisfactory; rising: 15% in the last 20 school days vs 1% before
+1256,S005305,ES-A,1,universal,satisfactory,3.3,4,120,rising,,absent 4 of 120 days enrolled (3.3%): satisfactory; rising: 20.5% in the last 20 school days vs 0% before
+1257,S100517,ES-B,3,universal,satisfactory,3.3,4,120,rising,,absent 4 of 120 days enrolled (3.3%): satisfactory; rising: 15.4% in the last 20 school days vs 1% before
+1258,S212346,ES-B,1,universal,satisfactory,3.3,4,120,rising,,absent 4 of 120 days enrolled (3.3%): satisfactory; rising: 15.4% in the last 20 school days vs 1% before
+1259,S469045,ES-B,5,universal,satisfactory,3.3,4,120,rising,,absent 4 of 120 days enrolled (3.3%): satisfactory; rising: 15.4% in the last 20 school days vs 1% before
+1260,S863318,HS-A,10,universal,satisfactory,3.3,4,121,rising,,absent 4 of 121 days enrolled (3.3%): satisfactory; rising: 15% in the last 20 school days vs 1% before
+1261,S020748,ES-B,5,universal,satisfactory,2.9,3.5,120,rising,,absent 3.5 of 120 days enrolled (2.9%): satisfactory; rising: 12.8% in the last 20 school days vs 1% before
+1262,S398891,MS-A,8,universal,satisfactory,2.9,3.5,121,rising,,absent 3.5 of 121 days enrolled (2.9%): satisfactory; rising: 15% in the last 20 school days vs 0.5% before
+1263,S927073,ES-B,4,universal,satisfactory,2.5,3,120,rising,,absent 3 of 120 days enrolled (2.5%): satisfactory; rising: 15.4% in the last 20 school days vs 0% before
+1264,S507163,MS-A,7,universal,satisfactory,2.5,3,121,rising,,absent 3 of 121 days enrolled (2.5%): satisfactory; rising: 15% in the last 20 school days vs 0% before
+1265,S655737,MS-A,8,universal,satisfactory,2.5,3,121,rising,,absent 3 of 121 days enrolled (2.5%): satisfactory; rising: 15% in the last 20 school days vs 0% before
+1266,S346186,ES-A,2,universal,satisfactory,2.3,2,87.5,rising,,absent 2 of 87.5 days enrolled (2.3%): satisfactory; rising: 10.3% in the last 20 school days vs 0% before
+1267,S343247,ES-B,3,universal,satisfactory,1.7,2,120,rising,,absent 2 of 120 days enrolled (1.7%): satisfactory; rising: 10.3% in the last 20 school days vs 0% before
+1268,S574270,ES-A,5,universal,satisfactory,1.7,2,120,rising,,absent 2 of 120 days enrolled (1.7%): satisfactory; rising: 10.3% in the last 20 school days vs 0% before
+1269,S637583,HS-A,12,universal,satisfactory,1.7,2,121,rising,,absent 2 of 121 days enrolled (1.7%): satisfactory; rising: 10% in the last 20 school days vs 0% before

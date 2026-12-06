@@ -1,0 +1,53 @@
+# attendance-lab policy. Every number here is an ILLUSTRATIVE EXAMPLE for a made-up district,
+# modeled on common chronic-absence definitions. It is not any state's official calculation,
+# not a reporting rule and not a compliance standard. Set it with your own district staff.
+
+[policy]
+name = "Example chronic absence policy"
+# The last day of data. Attendance rows after it are AT008; days after it are not counted
+# yet, and the early-warning projection runs from it to the end of the calendar. Leave it out
+# to use the latest attendance date.
+as_of = "2026-02-27"
+
+[chronic]
+# Chronically absent: missing at least this percent of the days enrolled.
+threshold_pct = 10
+# Commonly used tiers: satisfactory below at_risk_pct, at risk from at_risk_pct, moderate
+# chronic from threshold_pct, severe chronic from severe_pct.
+at_risk_pct = 5
+severe_pct = 20
+# A student needs at least this many enrolled days (at a school, for school rates) to be rated.
+min_enrolled_days = 10
+
+[days]
+# A half day counts as this percent of a full day, for days enrolled and days absent alike.
+half_day_weight_pct = 50
+# A tardy or early dismissal missing at least this percent of the day's minutes counts as half
+# a day absent; a shorter one counts as present.
+partial_absent_pct = 50
+# Out-of-school suspension always counts as absent. In-school suspension is counted as present
+# by default because the student is in the building.
+in_school_suspension_absent = false
+
+[groups]
+# Group and school-by-grade rates need at least this many rated students; smaller cells are
+# suppressed for privacy.
+min_cell = 10
+
+[signals]
+# The recent window: the last recent_days instructional days a student was enrolled.
+recent_days = 20
+# The early window: the first early_days instructional days a student was enrolled.
+early_days = 30
+# Rising: the recent rate is at or above the threshold and this many points above the rate
+# before it. Recovering: the early rate was at or above the threshold, the recent rate is
+# below it, and at least this many points lower.
+trend_points = 10
+# Monday and Friday: at least this many absences, and at least this percent on those days.
+monfri_min_absences = 5
+monfri_share_pct = 70
+# A run of this many consecutive instructional days fully absent.
+streak_days = 5
+# Mostly suspensions: at least this many suspension days and this percent of days absent.
+suspension_min_days = 3
+suspension_share_pct = 50
