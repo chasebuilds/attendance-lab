@@ -16,7 +16,7 @@ from attendance_lab.rules import ROW_PRECEDENCE, RULES, SPAN_PRECEDENCE
 ROOT = Path(__file__).resolve().parents[1]
 README = (ROOT / "README.md").read_text(encoding="utf-8")
 FLAT = " ".join(README.split())
-STATED_TESTS = 700
+STATED_TESTS = 1_100
 
 
 def _collected():
@@ -100,7 +100,7 @@ def test_story_sentences_appear_verbatim(line):
 
 
 def test_test_count_is_stated_and_true(collected):
-    assert f"{STATED_TESTS}+ tests (the suite collects at least {STATED_TESTS})" in README
+    assert f"{STATED_TESTS:,}+ tests (the suite collects at least {STATED_TESTS:,})" in README
     assert len(collected) >= STATED_TESTS
 
 
